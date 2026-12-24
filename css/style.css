@@ -206,7 +206,7 @@
     --count-title-size: clamp(32px,6vw,48px);
     --count-title-weight: 400;
     --count-title-letter-spacing: 0px;
-    --count-title-color: var(--c-gold-light);
+    --count-title-color: #7f2855;
     --count-title-font: 'Parisienne', cursive;
     --count-content-x: 0px;
     --count-content-y: -180px;
