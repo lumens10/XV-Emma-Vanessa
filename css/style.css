@@ -1087,7 +1087,7 @@
 --footer-ornament-width: 150px;
 /* Posición */
 --footer-ornament-x: 0px;
---footer-ornament-y: 110px;
+--footer-ornament-y: 500px;
 /* Espacio inferior */
 --footer-ornament-margin-bottom: 0px;
 /* =========================================================
@@ -1103,7 +1103,7 @@
 --footer-title-font: 'Parisienne', cursive;
 /* Posición */
 --footer-title-x: 0px;
---footer-title-y: 110px;
+--footer-title-y: 330px;
 /* Espaciado */
 --footer-title-margin-top: 0px;
 --footer-title-margin-bottom: 0px;
@@ -1125,7 +1125,7 @@
 --footer-text-margin-bottom: 15px;
 /* Posición */
 --footer-text-x: 0px;
---footer-text-y: 330px;
+--footer-text-y: 500px;
 /* =========================================================
    FIRMA — CON AMOR
 ========================================================= */
