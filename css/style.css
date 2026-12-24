@@ -102,7 +102,7 @@
 --hero-title-image-max-width: 85vw;
 --hero-title-image-max-height: 25svh;
 --hero-title-image-x: 0px;
---hero-title-image-y: -500px;
+--hero-title-image-y: -400px;
 --hero-title-x: 0px;
 --hero-title-y: clamp(70px,16.25svh,130px);
 /* --- MIS XV --- */
@@ -209,7 +209,7 @@
     --count-title-color: #7f2855;
     --count-title-font: 'Parisienne', cursive;
     --count-content-x: 0px;
-    --count-content-y: -180px;
+    --count-content-y: -220px;
     --count-title-x: 0px;
     --count-title-y: 0px;
     --count-item-padding: 0 clamp(6px,2vw,16px);
