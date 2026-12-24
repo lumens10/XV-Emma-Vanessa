@@ -102,7 +102,7 @@
 --hero-title-image-max-width: 85vw;
 --hero-title-image-max-height: 25svh;
 --hero-title-image-x: 0px;
---hero-title-image-y: 150px;
+--hero-title-image-y: -500px;
 --hero-title-x: 0px;
 --hero-title-y: clamp(70px,16.25svh,130px);
 /* --- MIS XV --- */
@@ -198,7 +198,7 @@
 
  
     /* ===== CUENTA REGRESIVA ===== */
-    --count-section-padding: 200px 25px;
+    --count-section-padding: 300px 25px;
     --count-bg-x: 50%;
     --count-bg-y: 50%;
     --count-title-margin-top: 30px;
