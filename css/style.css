@@ -2188,7 +2188,7 @@ font-size: var(--section-text-size);
             rgba(9, 8, 7, 0),
             rgba(9, 8, 7, 0)
         ),
-        url("../images/emma5.jpg")
+        url("../images/emma2.jpg")
         var(--count-bg-x) var(--count-bg-y) / cover no-repeat;
 
     padding: var(--count-section-padding);
@@ -3850,7 +3850,7 @@ line-height: var(--count-number-line-height);
             rgba(5, 4, 3, 0),
             rgba(5, 4, 3, 0)
         ),
-        url('../images/Fondo 3.jpg')
+        url('../images/emma5.jpg')
         center center /
         cover no-repeat;
 
