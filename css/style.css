@@ -234,7 +234,7 @@
     --count-divider-color: #7f2855;
     --count-divider-opacity: .45;
     --count-divider-x: 0px;
-    --count-divider-y: 0px;
+    --count-divider-y: -10px;
 /* =========================================================
    ANIMACIÓN INDIVIDUAL — COUNTDOWN
    ========================================================= */
