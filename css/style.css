@@ -1087,7 +1087,7 @@
 --footer-ornament-width: 150px;
 /* Posición */
 --footer-ornament-x: 0px;
---footer-ornament-y: 600px;
+--footer-ornament-y: 550px;
 /* Espacio inferior */
 --footer-ornament-margin-bottom: 0px;
 /* =========================================================
@@ -1125,7 +1125,7 @@
 --footer-text-margin-bottom: 15px;
 /* Posición */
 --footer-text-x: 0px;
---footer-text-y: 600px;
+--footer-text-y: 550px;
 /* =========================================================
    FIRMA — CON AMOR
 ========================================================= */
