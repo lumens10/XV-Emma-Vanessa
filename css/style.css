@@ -689,7 +689,7 @@
 --envelope-label-font: 'Montserrat', sans-serif;
 --envelope-label-size: 10px;
 --envelope-label-weight: 400;
---envelope-label-letter-spacing: 0px;
+--envelope-label-letter-spacing: 2px;
 --envelope-label-margin: 0 0 20px;
 --envelope-label-x: 0px;
 --envelope-label-y: 0px;
