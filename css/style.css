@@ -93,7 +93,7 @@
 /* --- Nombre Emma Vanessa --- */
 --hero-title-margin: 22px 0;
 --hero-title-size: clamp(80px,22vw,190px);
---hero-title-weight: 100;
+--hero-title-weight: 50;
 --hero-title-line-height: .75;
 --hero-title-letter-spacing: 0px;
 --hero-title-color: var(--c-cream);
