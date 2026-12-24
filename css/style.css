@@ -687,7 +687,7 @@
 /* --- Etiqueta de sección --- */
 --envelope-label-color: #7f2855;
 --envelope-label-font: 'Montserrat', sans-serif;
---envelope-label-size: 10px;
+--envelope-label-size: 20px;
 --envelope-label-weight: 400;
 --envelope-label-letter-spacing: 2px;
 --envelope-label-margin: 0 0 20px;
