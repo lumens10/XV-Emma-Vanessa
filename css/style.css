@@ -208,6 +208,8 @@
     --count-title-letter-spacing: 0px;
     --count-title-color: var(--c-gold-light);
     --count-title-font: 'Parisienne', cursive;
+    --count-content-x: 0px;
+    --count-content-y: 0px;
     --count-title-x: 0px;
     --count-title-y: 0px;
     --count-item-padding: 0 clamp(6px,2vw,16px);
@@ -6875,6 +6877,7 @@ body.gallery-lightbox-open {
 .hero .eyebrow { translate: var(--hero-eyebrow-x) var(--hero-eyebrow-y); }
 .hero p { translate: var(--hero-text-x) var(--hero-text-y); }
 .hero-date { translate: var(--hero-date-x) var(--hero-date-y); }
+.countdown-content { translate: var(--count-content-x) var(--count-content-y); }
 .countdown-title { translate: var(--count-title-x) var(--count-title-y); }
 .count-item span { translate: var(--count-number-x) var(--count-number-y); }
 .count-item small { translate: var(--count-label-x) var(--count-label-y); }
