@@ -209,7 +209,7 @@
     --count-title-color: var(--c-gold-light);
     --count-title-font: 'Parisienne', cursive;
     --count-content-x: 0px;
-    --count-content-y: 0px;
+    --count-content-y: -60px;
     --count-title-x: 0px;
     --count-title-y: 0px;
     --count-item-padding: 0 clamp(6px,2vw,16px);
