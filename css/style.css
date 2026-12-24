@@ -1663,26 +1663,6 @@ text-transform: uppercase;
    HERO
 ========================================================= */
 
-.hero-intro-combined {
-    position: relative;
-
-    width: 100%;
-
-    background:
-        linear-gradient(
-            rgba(10, 8, 5, 0),
-            rgba(10, 8, 5, 0)
-        ),
-        url('../images/emma7.jpg')
-        var(--hero-bg-x)
-        var(--hero-bg-y) /
-        cover no-repeat;
-}
-
-.hero-intro-combined .hero {
-    background: transparent;
-}
-
 .hero {
 
     position: relative;
@@ -2170,7 +2150,13 @@ font-size: var(--section-text-size);
 
     position: relative;
 
-    background: transparent;
+    background:
+        linear-gradient(
+            rgba(9, 8, 7, 0),
+            rgba(9, 8, 7, 0)
+        ),
+        url("../images/Fondo 5.jpg")
+        center center / cover no-repeat;
 }
 
 .intro .ornament img {
