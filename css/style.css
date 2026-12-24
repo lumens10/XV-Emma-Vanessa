@@ -1065,7 +1065,7 @@
    FONDO
 ========================================================= */
 /* Imagen de fondo */
---footer-bg-image: url('../images/Fondo 1.jpg');
+--footer-bg-image: url('../images/emma6.jpg');
 /* Posición de la imagen de fondo */
 --footer-bg-x: 50%;
 --footer-bg-y: 50%;
@@ -1087,7 +1087,7 @@
 --footer-ornament-width: 150px;
 /* Posición */
 --footer-ornament-x: 0px;
---footer-ornament-y: 330px;
+--footer-ornament-y: -330px;
 /* Espacio inferior */
 --footer-ornament-margin-bottom: 0px;
 /* =========================================================
@@ -1103,7 +1103,7 @@
 --footer-title-font: 'Parisienne', cursive;
 /* Posición */
 --footer-title-x: 0px;
---footer-title-y: 330px;
+--footer-title-y: -330px;
 /* Espaciado */
 --footer-title-margin-top: 0px;
 --footer-title-margin-bottom: 0px;
