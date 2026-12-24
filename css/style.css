@@ -233,6 +233,8 @@
     --count-divider-height: 35px;
     --count-divider-color: #7f2855;
     --count-divider-opacity: .45;
+    --count-divider-x: 0px;
+    --count-divider-y: 0px;
 /* =========================================================
    ANIMACIÓN INDIVIDUAL — COUNTDOWN
    ========================================================= */
@@ -2295,11 +2297,13 @@ line-height: var(--count-number-line-height);
     width: 1px;
 
     height: var(--count-divider-height);
-flex-shrink: 0;
+    flex-shrink: 0;
 
     background: var(--count-divider-color);
 
     opacity: var(--count-divider-opacity);
+
+    translate: var(--count-divider-x) var(--count-divider-y);
 }
 
 
