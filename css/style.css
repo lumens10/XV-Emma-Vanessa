@@ -101,8 +101,8 @@
 --hero-title-image-width: 620px;
 --hero-title-image-max-width: 85vw;
 --hero-title-image-max-height: 25svh;
---hero-title-image-x: 50px;
---hero-title-image-y: 60px;
+--hero-title-image-x: 60px;
+--hero-title-image-y: -60px;
 --hero-title-x: 0px;
 --hero-title-y: clamp(70px,16.25svh,130px);
 /* --- MIS XV --- */
