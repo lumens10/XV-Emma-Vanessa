@@ -714,7 +714,7 @@
 --envelope-text-size: 14px;
 --envelope-text-weight: 300;
 --envelope-text-line-height: 1.9;
---envelope-text-letter-spacing: -0.5px;
+--envelope-text-letter-spacing: -2px;
 --envelope-text-margin: 20px auto;
 --envelope-text-x: 0px;
 --envelope-text-y: 0px;
