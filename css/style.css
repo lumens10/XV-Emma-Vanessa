@@ -101,6 +101,8 @@
 --hero-title-image-width: 620px;
 --hero-title-image-max-width: 85vw;
 --hero-title-image-max-height: 25svh;
+--hero-title-image-x: 0px;
+--hero-title-image-y: 0px;
 --hero-title-x: 0px;
 --hero-title-y: clamp(70px,16.25svh,130px);
 /* --- MIS XV --- */
@@ -1915,6 +1917,7 @@ text-transform: uppercase;
     height: auto;
     margin: 0 auto;
     object-fit: contain;
+    translate: var(--hero-title-image-x) var(--hero-title-image-y);
 }
 
 
