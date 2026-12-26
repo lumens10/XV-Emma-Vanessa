@@ -103,8 +103,14 @@
 --hero-title-image-max-height: 25svh;
 --hero-title-image-x: 0px;
 --hero-title-image-y: -445px;
+/* --- Segundo PNG: Mis XV --- */
+--hero-extra-image-width: 170px;
+--hero-extra-image-max-width: 85vw;
+--hero-extra-image-max-height: 25svh;
+--hero-extra-image-x: 0px;
+--hero-extra-image-y: 0px;
 --hero-title-x: 0px;
---hero-title-y: -430px;
+--hero-title-y: 0px;
 /* --- MIS XV --- */
 --hero-eyebrow-size: 40px;
 --hero-eyebrow-letter-spacing: 3px;
@@ -1948,6 +1954,16 @@ text-transform: uppercase;
     translate: var(--hero-title-image-x) var(--hero-title-image-y);
 }
 
+.hero-extra-image {
+    display: block;
+    width: var(--hero-extra-image-width);
+    max-width: min(var(--hero-extra-image-max-width), calc(100vw - 40px));
+    max-height: var(--hero-extra-image-max-height);
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+    translate: var(--hero-extra-image-x) var(--hero-extra-image-y);
+}
 
 /* =========================================================
    ANIMACIÓN — Emma Vanessa
@@ -6640,6 +6656,8 @@ body.gallery-lightbox-open {
         --hero-title-size: 100px;
         --hero-title-image-max-width: 280px;
         --hero-title-image-max-height: 180px;
+        --hero-extra-image-max-width: 280px;
+        --hero-extra-image-max-height: 180px;
         --hero-title-y: 130px;
         --hero-eyebrow-y: -120px;
         --hero-text-size: 21px;
