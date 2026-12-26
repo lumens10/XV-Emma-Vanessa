@@ -624,7 +624,7 @@
  
     /* ===== VESTIMENTA ===== */
 /* Control del tamaño del bloque */
---dress-section-padding: 300px 25px;
+--dress-section-padding: 220px 25px;
 /* --- Etiqueta: CÓDIGO DE VESTIMENTA --- */
 --dress-label-color: #7f2855;
 --dress-label-font: 'Montserrat', sans-serif;
