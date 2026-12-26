@@ -280,7 +280,7 @@
 /* ===== NÚMERO ===== */
 /* 19 */
 --date-title-margin-top: 25px;
---date-number-size: 20px;
+--date-number-size: 50px;
 --date-number-weight: 300;
 --date-number-line-height: .7;
 --date-number-color: #7f2855;
