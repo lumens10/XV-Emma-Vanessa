@@ -3869,6 +3869,14 @@ line-height: var(--count-number-line-height);
 
 .dress-section .section-label {
 
+    display: block;
+
+    position: relative;
+
+    left: var(--dress-label-x);
+
+    top: var(--dress-label-y);
+
     margin: var(--dress-label-margin);
 
     font-family: var(--dress-label-font);
@@ -3880,10 +3888,6 @@ line-height: var(--count-number-line-height);
     letter-spacing: var(--dress-label-letter-spacing);
 
     color: var(--dress-label-color);
-
-    translate:
-        var(--dress-label-x)
-        var(--dress-label-y);
 }
 
 
