@@ -2418,11 +2418,7 @@ line-height: var(--count-number-line-height);
     margin-top:
         var(--date-year-margin-top);
 
-    font-size:
-        min(
-            var(--date-year-size),
-            12vw
-        );
+    font-size: var(--date-year-size);
 
     color:
         var(--date-year-color);
@@ -2507,11 +2503,7 @@ line-height: var(--count-number-line-height);
 
 .date-details span {
 
-    font-size:
-        min(
-            var(--date-detail-value-size),
-            8vw
-        );
+    font-size: var(--date-detail-value-size);
 
     color:
         var(--date-detail-value-color);
@@ -3157,7 +3149,7 @@ line-height: var(--count-number-line-height);
 
     font-family: var(--event-time-font);
 
-    font-size: min(var(--event-time-size), 9vw);
+    font-size: var(--event-time-size);
 
     color: var(--event-time-color);
 }
@@ -3455,11 +3447,7 @@ line-height: var(--count-number-line-height);
 
     font-family: var(--gallery-title-font);
 
-    font-size:
-        min(
-            var(--gallery-title-size),
-            12vw
-        );
+    font-size: var(--gallery-title-size);
 
     font-weight: var(--gallery-title-weight);
 
@@ -3921,7 +3909,7 @@ line-height: var(--count-number-line-height);
 
     width: var(--dress-icon-size);
 
-    max-width: 16vw;
+    max-width: 70px;
 
     height: auto;
 
@@ -3939,11 +3927,7 @@ line-height: var(--count-number-line-height);
 
     font-family: var(--dress-title-font);
 
-    font-size:
-        min(
-            var(--dress-title-size),
-            14vw
-        );
+    font-size: var(--dress-title-size);
 
     font-weight: var(--dress-title-weight);
 
@@ -4160,7 +4144,7 @@ line-height: var(--count-number-line-height);
 
     width: var(--envelope-icon-size);
 
-    max-width: 16vw;
+    max-width: 70px;
 
     height: auto;
 
@@ -4178,11 +4162,7 @@ line-height: var(--count-number-line-height);
 
     font-family: var(--envelope-title-font);
 
-    font-size:
-        min(
-            var(--envelope-title-size),
-            14vw
-        );
+    font-size: var(--envelope-title-size);
 
     font-weight: var(--envelope-title-weight);
 
@@ -4208,11 +4188,7 @@ line-height: var(--count-number-line-height);
 
     font-family: var(--envelope-text-font);
 
-    font-size:
-        min(
-            var(--envelope-text-size),
-            6vw
-        );
+    font-size: var(--envelope-text-size);
 
     font-weight: var(--envelope-text-weight);
 
@@ -4356,11 +4332,7 @@ line-height: var(--count-number-line-height);
 
     font-family: var(--timeline-section-label-font);
 
-    font-size:
-        min(
-            var(--timeline-section-label-size),
-            6vw
-        );
+    font-size: var(--timeline-section-label-size);
 
     font-weight: var(--timeline-section-label-weight);
 
@@ -4385,11 +4357,7 @@ line-height: var(--count-number-line-height);
 
     font-family: var(--timeline-section-title-font);
 
-    font-size:
-        min(
-            var(--timeline-section-title-size),
-            14vw
-        );
+    font-size: var(--timeline-section-title-size);
 
     font-weight: var(--timeline-section-title-weight);
 
@@ -4504,11 +4472,7 @@ line-height: var(--count-number-line-height);
 
     font-family: var(--timeline-label-font);
 
-    font-size:
-        min(
-            var(--timeline-label-size),
-            6vw
-        );
+    font-size: var(--timeline-label-size);
 
     font-weight: var(--timeline-label-weight);
 
@@ -4534,11 +4498,7 @@ line-height: var(--count-number-line-height);
 
     font-family: var(--timeline-title-font);
 
-    font-size:
-        min(
-            var(--timeline-title-size),
-            10vw
-        );
+    font-size: var(--timeline-title-size);
 
     font-weight: var(--timeline-title-weight);
 
@@ -4752,7 +4712,7 @@ text-align: center;
 
     font-family: var(--pass-title-font);
 
-    font-size: min(var(--pass-title-size), 18vw);
+    font-size: var(--pass-title-size);
 
     font-weight: var(--pass-title-weight);
 }
@@ -4761,7 +4721,7 @@ text-align: center;
 .pass-name {
     font-family: var(--pass-name-font);
 
-    font-size: min(var(--pass-name-size), 12vw);
+    font-size: var(--pass-name-size);
 font-style: italic;
 }
 
@@ -4794,7 +4754,7 @@ text-transform: uppercase;
 
     font-family: var(--pass-number-font);
 
-    font-size: min(var(--pass-number-size), 15vw);
+    font-size: var(--pass-number-size);
 
     font-weight: var(--pass-number-weight);
 }
@@ -5176,7 +5136,7 @@ border-radius: 2px;
 
     background: var(--whatsapp-bg);
 color: var(--whatsapp-color);
-font-size: min(var(--whatsapp-size), 3vw);
+font-size: var(--whatsapp-size);
 
     font-weight: var(--whatsapp-weight);
 
@@ -5427,9 +5387,9 @@ text-transform: uppercase;
     bottom: var(--music-bottom);
 z-index: 500;
 
-    width: min(var(--music-size), 14vw);
+    width: var(--music-size);
 
-    height: min(var(--music-size), 14vw);
+    height: var(--music-size);
 border-radius: 50%;
 
     border:
@@ -5882,11 +5842,7 @@ cursor: pointer;
 
     display: block;
 
-    width:
-        min(
-            var(--footer-ornament-width),
-            70vw
-        );
+    width: var(--footer-ornament-width);
 
     height: auto;
 
@@ -5916,11 +5872,7 @@ cursor: pointer;
     font-family:
         var(--footer-title-font);
 
-    font-size:
-        min(
-            var(--footer-title-size),
-            20vw
-        );
+    font-size: var(--footer-title-size);
 
     font-weight:
         var(--footer-title-weight);
@@ -6653,6 +6605,46 @@ body.gallery-lightbox-open {
 
 @media (max-width: 600px) {
 
+    :root {
+        --opening-logo-width: 260px;
+        --opening-logo-max-height: 380px;
+        --opening-title-size: 34px;
+        --hero-min-height: 844px;
+        --hero-photo-max-width: 292px;
+        --hero-title-size: 190px;
+        --hero-title-image-max-width: 331px;
+        --hero-title-image-max-height: 211px;
+        --hero-title-y: 130px;
+        --hero-eyebrow-y: -169px;
+        --hero-text-size: 28px;
+        --hero-text-y: 150px;
+        --hero-date-y: 160px;
+        --intro-title-size: 80px;
+        --count-item-padding: 0 16px;
+        --count-title-size: 48px;
+        --count-number-size: 60px;
+        --count-label-size: 14px;
+        --date-details-gap: 60px;
+        --date-detail-min-width: 100px;
+        --event-min-height: 675px;
+        --event-title-size: 100px;
+        --gallery-item-min-height: 220px;
+        --dress-title-size: 80px;
+        --envelope-title-size: 80px;
+        --timeline-item-padding: 35px 20px;
+        --pass-section-padding: 100px 20px;
+        --pass-card-padding: 60px 30px;
+        --pass-title-margin: 30px 0 5px;
+        --pass-line-margin: 30px auto;
+        --pass-number-margin: 10px;
+        --pass-title-size: 75px;
+        --pass-name-size: 35px;
+        --pass-number-size: 60px;
+        --section-title-size: 80px;
+        --footer-min-height: 844px;
+        --footer-title-size: 80px;
+    }
+
     .gallery-lightbox {
 
         padding: 15px;
@@ -7013,31 +7005,31 @@ body,
 /* Títulos y textos: el valor del Panel es el máximo maestro;
    el viewport pone un límite de seguridad cuando es necesario. */
 .section h2 {
-    font-size: min(var(--section-title-size), 20vw);
+    font-size: var(--section-title-size);
 }
 
 .section p {
-    font-size: min(var(--section-text-size), 4vw);
+    font-size: var(--section-text-size);
 }
 
 .intro h2 {
-    font-size: min(var(--intro-title-size), 20vw);
+    font-size: var(--intro-title-size);
 }
 
-.intro .intro-p1 { font-size: min(var(--intro-p1-size), 4vw); }
-.intro .intro-p-new { font-size: min(var(--intro-p-new-size), 4vw); }
-.intro .intro-p2 { font-size: min(var(--intro-p2-size), 4vw); }
+.intro .intro-p1 { font-size: var(--intro-p1-size); }
+.intro .intro-p-new { font-size: var(--intro-p-new-size); }
+.intro .intro-p2 { font-size: var(--intro-p2-size); }
 
 .countdown {
     min-width: 0;
 }
 
 .count-item span {
-    font-size: min(var(--count-number-size), 15vw);
+    font-size: var(--count-number-size);
 }
 
 .count-item small {
-    font-size: min(var(--count-label-size), 3.5vw);
+    font-size: var(--count-label-size);
 }
 
 .date-section h2 {
@@ -7055,15 +7047,15 @@ body,
 }
 
 .event-content h2 {
-    font-size: min(var(--event-title-size), 21vw);
+    font-size: var(--event-title-size);
 }
 
 .dress-section h2 {
-    font-size: min(var(--dress-title-size), 20vw);
+    font-size: var(--dress-title-size);
 }
 
 .envelopes-section h2 {
-    font-size: min(var(--envelope-title-size), 20vw);
+    font-size: var(--envelope-title-size);
 }
 
 .timeline-item strong {
@@ -7080,15 +7072,15 @@ body,
 }
 
 .pass-card h2 {
-    font-size: min(var(--pass-title-size), 18vw);
+    font-size: var(--pass-title-size);
 }
 
 .pass-name {
-    font-size: min(var(--pass-name-size), 12vw);
+    font-size: var(--pass-name-size);
 }
 
 .pass-number {
-    font-size: min(var(--pass-number-size), 15vw);
+    font-size: var(--pass-number-size);
     line-height: 1;
 }
 
