@@ -277,7 +277,7 @@
 --date-label-color: #7f2855;
 /* ===== NÚMERO ===== */
 /* 19 */
---date-title-margin-top: 25px;
+--date-title-margin-top: 15px;
 --date-number-size: clamp(120px, 30vw, 220px);
 --date-number-weight: 300;
 --date-number-line-height: .7;
