@@ -277,6 +277,10 @@
 /* ===== ETIQUETA ===== */
 /* RESERVA LA FECHA */
 --date-label-color: #7f2855;
+--date-label-size: 20px;
+--date-label-margin: 0 0 0;
+--date-label-x: 100px;
+--date-label-y: 0px;
 /* ===== NÚMERO ===== */
 /* 19 */
 --date-title-margin-top: 25px;
@@ -285,7 +289,7 @@
 --date-number-line-height: .7;
 --date-number-color: #7f2855;
 --date-number-font: 'Cormorant Garamond', serif;
---date-number-x: 50px;
+--date-number-x: 100px;
 --date-number-y: 0px;
 /* ===== MES ===== */
 /* DICIEMBRE */
@@ -294,12 +298,16 @@
 --date-month-letter-spacing: 7px;
 --date-month-color: #7f2855;
 --date-month-font: 'Montserrat', sans-serif;
+--date-month-x: 100px;
+--date-month-y: 0px;
 /* ===== AÑO ===== */
 /* 2026 */
 --date-year-margin-top: 10px;
 --date-year-size: 32px;
 --date-year-color: #7f2855;
 --date-year-font: 'Cormorant Garamond', serif;
+--date-year-x: 100px;
+--date-year-y: 0px;
 /* ===== DETALLES ===== */
 --date-details-max-width: 500px;
 --date-details-margin: 60px auto 0;
@@ -2348,8 +2356,18 @@ line-height: var(--count-number-line-height);
 
 .date-section .section-label {
 
+    display: block;
+
+    margin: var(--date-label-margin);
+
+    font-size: var(--date-label-size);
+
     color:
         var(--date-label-color);
+
+    translate:
+        var(--date-label-x)
+        var(--date-label-y);
 }
 
 
@@ -2405,6 +2423,10 @@ line-height: var(--count-number-line-height);
 
     font-family:
         var(--date-month-font);
+
+    translate:
+        var(--date-month-x)
+        var(--date-month-y);
 }
 
 
@@ -2425,6 +2447,10 @@ line-height: var(--count-number-line-height);
 
     font-family:
         var(--date-year-font);
+
+    translate:
+        var(--date-year-x)
+        var(--date-year-y);
 }
 
 
@@ -6914,7 +6940,10 @@ body.gallery-lightbox-open {
 .countdown-title { translate: var(--count-title-x) var(--count-title-y); }
 .count-item span { translate: var(--count-number-x) var(--count-number-y); }
 .count-item small { translate: var(--count-label-x) var(--count-label-y); }
+.date-section .section-label { translate: var(--date-label-x) var(--date-label-y); }
 .date-section h2 { translate: var(--date-number-x) var(--date-number-y); }
+.date-section .month { translate: var(--date-month-x) var(--date-month-y); }
+.date-section .year { translate: var(--date-year-x) var(--date-year-y); }
 .family-card { translate: var(--family-card-x) var(--family-card-y); }
 .family-card p { translate: var(--family-text-x) var(--family-text-y); }
 .sub-heading { translate: var(--family-subheading-x) var(--family-subheading-y); }
