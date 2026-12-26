@@ -6606,43 +6606,43 @@ body.gallery-lightbox-open {
 @media (max-width: 600px) {
 
     :root {
-        --opening-logo-width: 260px;
-        --opening-logo-max-height: 380px;
-        --opening-title-size: 34px;
+        --opening-logo-width: 120px;
+        --opening-logo-max-height: 300px;
+        --opening-title-size: 28px;
         --hero-min-height: 844px;
         --hero-photo-max-width: 292px;
-        --hero-title-size: 190px;
-        --hero-title-image-max-width: 331px;
-        --hero-title-image-max-height: 211px;
+        --hero-title-size: 100px;
+        --hero-title-image-max-width: 280px;
+        --hero-title-image-max-height: 180px;
         --hero-title-y: 130px;
-        --hero-eyebrow-y: -169px;
-        --hero-text-size: 28px;
+        --hero-eyebrow-y: -120px;
+        --hero-text-size: 21px;
         --hero-text-y: 150px;
         --hero-date-y: 160px;
-        --intro-title-size: 80px;
+        --intro-title-size: 55px;
         --count-item-padding: 0 16px;
-        --count-title-size: 48px;
-        --count-number-size: 60px;
-        --count-label-size: 14px;
+        --count-title-size: 38px;
+        --count-number-size: 50px;
+        --count-label-size: 12px;
         --date-details-gap: 60px;
         --date-detail-min-width: 100px;
         --event-min-height: 675px;
-        --event-title-size: 100px;
+        --event-title-size: 70px;
         --gallery-item-min-height: 220px;
-        --dress-title-size: 80px;
-        --envelope-title-size: 80px;
+        --dress-title-size: 55px;
+        --envelope-title-size: 55px;
         --timeline-item-padding: 35px 20px;
         --pass-section-padding: 100px 20px;
         --pass-card-padding: 60px 30px;
         --pass-title-margin: 30px 0 5px;
         --pass-line-margin: 30px auto;
         --pass-number-margin: 10px;
-        --pass-title-size: 75px;
+        --pass-title-size: 55px;
         --pass-name-size: 35px;
-        --pass-number-size: 60px;
-        --section-title-size: 80px;
+        --pass-number-size: 45px;
+        --section-title-size: 55px;
         --footer-min-height: 844px;
-        --footer-title-size: 80px;
+        --footer-title-size: 55px;
     }
 
     .gallery-lightbox {
