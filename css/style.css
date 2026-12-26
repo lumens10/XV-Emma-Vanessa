@@ -104,7 +104,7 @@
 --hero-title-image-x: 0px;
 --hero-title-image-y: -430px;
 --hero-title-x: 0px;
---hero-title-y: clamp(70px,16.25svh,130px);
+--hero-title-y: -430px;
 /* --- MIS XV --- */
 --hero-eyebrow-size: 40px;
 --hero-eyebrow-letter-spacing: 3px;
