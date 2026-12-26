@@ -272,13 +272,15 @@
    /* =================== FECHA ================= */
 /* ===== FONDO ===== */
 --date-bg: none;
+/* Control del tamaño del bloque */
+--date-section-padding: 110px 25px;
 /* ===== ETIQUETA ===== */
 /* RESERVA LA FECHA */
 --date-label-color: #7f2855;
 /* ===== NÚMERO ===== */
 /* 19 */
---date-title-margin-top: 15px;
---date-number-size: clamp(120px, 30vw, 220px);
+--date-title-margin-top: 25px;
+--date-number-size: 20px;
 --date-number-weight: 300;
 --date-number-line-height: .7;
 --date-number-color: #7f2855;
@@ -287,7 +289,7 @@
 --date-number-y: 0px;
 /* ===== MES ===== */
 /* DICIEMBRE */
---date-month-margin-top: 15px;
+--date-month-margin-top: 25px;
 --date-month-size: 15px;
 --date-month-letter-spacing: 7px;
 --date-month-color: #7f2855;
@@ -2329,7 +2331,7 @@ line-height: var(--count-number-line-height);
 
     width: 100%;
 
-    padding: var(--section-padding);
+    padding: var(--date-section-padding);
 
     background:
         url("../images/emma4.jpg")
@@ -2362,10 +2364,7 @@ line-height: var(--count-number-line-height);
         var(--date-title-margin-top);
 
     font-size:
-        min(
-            var(--date-number-size),
-            30vw
-        );
+        var(--date-number-size);
 
     font-weight:
         var(--date-number-weight);
@@ -7042,7 +7041,7 @@ body,
 }
 
 .date-section h2 {
-    font-size: min(var(--date-number-size), 32vw);
+    font-size: var(--date-number-size);
 }
 
 .date-month,
