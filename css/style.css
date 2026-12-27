@@ -101,16 +101,14 @@
 --hero-title-image-width: 170px;
 --hero-title-image-max-width: 85vw;
 --hero-title-image-max-height: 25svh;
---hero-title-image-x: 0px;
---hero-title-image-y: -445px;
+--hero-emma-image-x: 0px;
+--hero-emma-image-y: -445px;
 /* --- Segundo PNG: Mis XV --- */
 --hero-extra-image-width: 100px;
 --hero-extra-image-max-width: 85vw;
 --hero-extra-image-max-height: 25svh;
---hero-extra-image-x: 0px;
---hero-extra-image-y: 0px;
---hero-title-x: 0px;
---hero-title-y: -100px;
+--hero-misxv-image-x: 100px;
+--hero-misxv-image-y: -100px;
 /* --- MIS XV --- */
 --hero-eyebrow-size: 40px;
 --hero-eyebrow-letter-spacing: 3px;
@@ -1941,9 +1939,6 @@ text-transform: uppercase;
     color:
         var(--hero-title-color);
 
-    translate:
-        var(--hero-title-x)
-        var(--hero-title-y);
 }
 
 .hero-title-image {
@@ -1954,7 +1949,7 @@ text-transform: uppercase;
     height: auto;
     margin: 0 auto;
     object-fit: contain;
-    translate: var(--hero-title-image-x) var(--hero-title-image-y);
+    translate: var(--hero-emma-image-x) var(--hero-emma-image-y);
 }
 
 .hero-extra-wrap {
@@ -1962,7 +1957,7 @@ text-transform: uppercase;
     left: 50%;
     top: 100%;
     transform: translateX(-50%);
-    translate: var(--hero-extra-image-x) var(--hero-extra-image-y);
+    translate: var(--hero-misxv-image-x) var(--hero-misxv-image-y);
 }
 
 .hero-extra-image {
@@ -6682,7 +6677,7 @@ body.gallery-lightbox-open {
         --hero-title-image-max-height: 180px;
         --hero-extra-image-max-width: 280px;
         --hero-extra-image-max-height: 180px;
-        --hero-title-y: 130px;
+        --hero-emma-image-y: 130px;
         --hero-eyebrow-y: -120px;
         --hero-text-size: 21px;
         --hero-text-y: 150px;
@@ -6973,7 +6968,6 @@ body.gallery-lightbox-open {
 ========================================================= */
 .opening-logo { translate: var(--opening-logo-x) var(--opening-logo-y); }
 .hero-photo { translate: var(--hero-photo-x) var(--hero-photo-y); }
-.hero h1 { translate: var(--hero-title-x) var(--hero-title-y); }
 .gold-line { translate: var(--hero-line-x) var(--hero-line-y); }
 .hero .eyebrow { translate: var(--hero-eyebrow-x) var(--hero-eyebrow-y); }
 .hero p { translate: var(--hero-text-x) var(--hero-text-y); }
