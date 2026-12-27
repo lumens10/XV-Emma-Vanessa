@@ -115,7 +115,7 @@
 --hero-secondary-image-duration: 1.8s;
 --hero-secondary-image-delay: 1.4s;
 /* --- MIS XV --- */
---hero-eyebrow-size: 38px;
+--hero-eyebrow-size: 35px;
 --hero-eyebrow-letter-spacing: 3px;
 --hero-eyebrow-color: var(--c-cream);
 --hero-eyebrow-x: 0px;
@@ -123,7 +123,7 @@
 /* --- Frase --- */
 --hero-text-max-width: 420px;
 --hero-text-margin: 25px auto;
---hero-text-size: clamp(21px,5vw,26px);
+--hero-text-size: clamp(21px,5vw,24px);
 --hero-text-weight: 300;
 --hero-text-line-height: 1.3;
 --hero-text-letter-spacing: 0px;
@@ -148,7 +148,7 @@
     --intro-ornament-size: inherit;
     --intro-ornament-x: 0px;
     --intro-ornament-y: 0px;
-    --intro-title-size: clamp(43px,10vw,78px);
+    --intro-title-size: clamp(40px,10vw,74px);
     --intro-title-weight: 300;
     --intro-title-font: 'Cormorant Garamond', serif;
     --intro-title-color: #7f2855;
@@ -224,7 +224,7 @@
     --count-bg-y: 50%;
     --count-title-margin-top: 30px;
     --count-title-margin-bottom: 18px;
-    --count-title-size: clamp(30px,6vw,46px);
+    --count-title-size: clamp(28px,6vw,43px);
     --count-title-weight: 400;
     --count-title-letter-spacing: 0px;
     --count-title-color: #7f2855;
@@ -235,7 +235,7 @@
     --count-title-y: 0px;
     --count-item-padding: 0 clamp(6px,2vw,16px);
     --count-gap: 0px;
-    --count-number-size: clamp(30px,7vw,58px);
+    --count-number-size: clamp(28px,7vw,55px);
     --count-number-weight: 500;
     --count-number-line-height: 1;
     --count-number-margin-bottom: 8px;
@@ -293,7 +293,7 @@
 /* ===== NÚMERO ===== */
 /* 19 */
 --date-title-margin-top: 25px;
---date-number-size: 48px;
+--date-number-size: 45px;
 --date-number-weight: 300;
 --date-number-line-height: .7;
 --date-number-color: #7f2855;
@@ -312,7 +312,7 @@
 /* ===== AÑO ===== */
 /* 2026 */
 --date-year-margin-top: 10px;
---date-year-size: 30px;
+--date-year-size: 28px;
 --date-year-color: #7f2855;
 --date-year-font: 'Cormorant Garamond', serif;
 --date-year-x: 100px;
@@ -409,7 +409,7 @@
    TÍTULO — MIS PADRES
 ========================================================= */
 --family-heading-margin: 0 0 25px;
---family-heading-size: 28px;
+--family-heading-size: 25px;
 --family-heading-weight: 300;
 --family-heading-line-height: 1.1;
 --family-heading-letter-spacing: 0px;
@@ -421,7 +421,7 @@
    SUBTÍTULO — MIS PADRINOS
 ========================================================= */
 --family-subheading-margin: 45px 0 25px;
---family-subheading-size: 28px;
+--family-subheading-size: 25px;
 --family-subheading-weight: 300;
 --family-subheading-line-height: 1.1;
 --family-subheading-letter-spacing: 0px;
@@ -485,7 +485,7 @@
    TÍTULO DEL EVENTO
 ========================================================= */
 --event-title-margin: 25px 0;
---event-title-size: clamp(48px, 11vw, 98px);
+--event-title-size: clamp(45px, 11vw, 94px);
 --event-title-weight: 300;
 --event-title-line-height: .9;
 --event-title-letter-spacing: 0px;
@@ -569,7 +569,7 @@
 --gallery-label-x: 0px;
 --gallery-label-y: 0px;
 /* --- Título: Un poco de mí --- */
---gallery-title-size: 46px;
+--gallery-title-size: 43px;
 --gallery-title-weight: 400;
 --gallery-title-line-height: 1;
 --gallery-title-color: #7f2855;
@@ -674,7 +674,7 @@
 /* --- Título: Formal --- */
 --dress-title-color: #7f2855;
 --dress-title-font: 'Cormorant Garamond', serif;
---dress-title-size: clamp(43px,10vw,78px);
+--dress-title-size: clamp(40px,10vw,74px);
 --dress-title-weight: 300;
 --dress-title-letter-spacing: 0px;
 --dress-title-margin: 20px auto 30px;
@@ -737,7 +737,7 @@
 /* --- Título --- */
 --envelope-title-color: #7f2855;
 --envelope-title-font: 'Cormorant Garamond', serif;
---envelope-title-size: clamp(43px,10vw,78px);
+--envelope-title-size: clamp(40px,10vw,74px);
 --envelope-title-weight: 300;
 --envelope-title-letter-spacing: 2px;
 --envelope-title-margin: 20px auto 30px;
@@ -790,7 +790,7 @@
 --timeline-section-label-x: 0px;
 --timeline-section-label-y: 0px;
 /* --- Título de sección: Programa --- */
---timeline-section-title-size: 46px;
+--timeline-section-title-size: 43px;
 --timeline-section-title-weight: 400;
 --timeline-section-title-letter-spacing: 0px;
 --timeline-section-title-line-height: 1;
@@ -826,7 +826,7 @@
 --timeline-label-x: 0px;
 --timeline-label-y: 0px;
 /* --- Nombre del evento --- */
---timeline-title-size: 28px;
+--timeline-title-size: 26px;
 --timeline-title-weight: 400;
 --timeline-title-color: #7f2855;
 --timeline-title-font: 'Cormorant Garamond', serif;
@@ -871,11 +871,11 @@
     --pass-card-x: 0px;
     --pass-card-y: 0px;
     --pass-title-margin: clamp(22px,7vw,30px) 0 5px;
-    --pass-title-size: 73px;
+    --pass-title-size: 69px;
     --pass-title-weight: 300;
     --pass-title-color: #7f2855;
     --pass-title-font: 'Cormorant Garamond', serif;
-    --pass-name-size: 33px;
+    --pass-name-size: 31px;
     --pass-name-weight: 400;
     --pass-name-color: #7f2855;
     --pass-name-font: 'Parisienne', cursive;
@@ -888,7 +888,7 @@
     --pass-text-letter-spacing: 2px;
     --pass-text-color: #7f2855;
     --pass-number-margin: clamp(7px,2.5vw,10px);
-    --pass-number-size: 58px;
+    --pass-number-size: 55px;
     --pass-number-weight: 400;
     --pass-number-color: #7f2855;
     --pass-number-font: 'Cormorant Garamond', serif;
@@ -1039,7 +1039,7 @@
    TIPOGRAFÍA
 ========================================================= */
 /* ETIQUETA */
---hotels-label-size: 60px;
+--hotels-label-size: 57px;
 --hotels-label-weight: 400;
 --hotels-label-letter-spacing: 2px;
 --hotels-label-line-height: 1.2;
@@ -1048,7 +1048,7 @@
 --hotels-description-weight: 400;
 --hotels-description-line-height: 1.6;
 /* NOMBRE DE LOS HOTELES */
---hotel-name-size: 48px;
+--hotel-name-size: 45px;
 --hotel-name-weight: 400;
 --hotel-name-letter-spacing: 0px;
 --hotel-name-line-height: 1;
@@ -1129,7 +1129,7 @@
    TÍTULO — Emma Vanessa
 ========================================================= */
 /* Tamaño */
---footer-title-size: 78px;
+--footer-title-size: 74px;
 /* Grosor */
 --footer-title-weight: 300;
 /* Color */
@@ -1205,7 +1205,7 @@
     --section-label-color: var(--c-gold-light);
     --section-title-max-width: 700px;
     --section-title-margin: 20px auto 30px;
-    --section-title-size: clamp(43px,10vw,78px);
+    --section-title-size: clamp(40px,10vw,74px);
     --section-title-weight: 300;
     --section-title-line-height: .95;
     --section-title-letter-spacing: 0px;
@@ -6657,37 +6657,37 @@ body.gallery-lightbox-open {
         --opening-title-size: 28px;
         --hero-min-height: 844px;
         --hero-photo-max-width: 292px;
-        --hero-title-size: 98px;
+        --hero-title-size: 94px;
         --hero-title-image-max-width: 280px;
         --hero-title-image-max-height: 180px;
         --hero-eyebrow-y: -120px;
-        --hero-text-size: 21px;
+        --hero-text-size: 19px;
         --hero-text-y: 150px;
         --hero-date-y: 160px;
-        --intro-title-size: 53px;
+        --intro-title-size: 49px;
         --count-item-padding: 0 16px;
-        --count-title-size: 36px;
-        --count-number-size: 48px;
+        --count-title-size: 33px;
+        --count-number-size: 45px;
         --count-label-size: 12px;
         --date-details-gap: 60px;
         --date-detail-min-width: 100px;
         --event-min-height: 675px;
-        --event-title-size: 68px;
+        --event-title-size: 64px;
         --gallery-item-min-height: 220px;
-        --dress-title-size: 53px;
-        --envelope-title-size: 53px;
+        --dress-title-size: 49px;
+        --envelope-title-size: 49px;
         --timeline-item-padding: 35px 20px;
         --pass-section-padding: 100px 20px;
         --pass-card-padding: 60px 30px;
         --pass-title-margin: 30px 0 5px;
         --pass-line-margin: 30px auto;
         --pass-number-margin: 10px;
-        --pass-title-size: 53px;
-        --pass-name-size: 33px;
-        --pass-number-size: 43px;
-        --section-title-size: 53px;
+        --pass-title-size: 49px;
+        --pass-name-size: 31px;
+        --pass-number-size: 40px;
+        --section-title-size: 49px;
         --footer-min-height: 844px;
-        --footer-title-size: 53px;
+        --footer-title-size: 49px;
     }
 
     .gallery-lightbox {
