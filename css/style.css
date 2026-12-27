@@ -102,9 +102,9 @@
 --hero-title-image-max-width: 85vw;
 --hero-title-image-max-height: 25svh;
 --hero-title-image-x: 0px;
---hero-title-image-y: -445px;
+--hero-title-image-y: 0px;
 --hero-title-x: 0px;
---hero-title-y: -100px;
+--hero-title-y: 0px;
 /* --- MIS XV --- */
 --hero-eyebrow-size: 40px;
 --hero-eyebrow-letter-spacing: 3px;
