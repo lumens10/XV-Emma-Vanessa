@@ -1957,10 +1957,15 @@ text-transform: uppercase;
     translate: var(--hero-title-image-x) var(--hero-title-image-y);
 }
 
-.hero-extra-image {
+.hero-extra-wrap {
     position: absolute;
     left: 50%;
     top: 100%;
+    transform: translateX(-50%);
+    translate: var(--hero-extra-image-x) var(--hero-extra-image-y);
+}
+
+.hero-extra-image {
     display: block;
     width: var(--hero-extra-image-width);
     max-width: min(var(--hero-extra-image-max-width), calc(100vw - 40px));
@@ -1968,8 +1973,20 @@ text-transform: uppercase;
     height: auto;
     margin: 0 auto;
     object-fit: contain;
-    transform: translateX(-50%);
-    translate: var(--hero-extra-image-x) var(--hero-extra-image-y);
+}
+
+#invitation.is-visible .hero-extra-image {
+    animation:
+        heroTextAppear
+        1.8s
+        ease-out
+        forwards;
+
+    animation-delay:
+        1.4s;
+
+    opacity:
+        0;
 }
 
 /* =========================================================
