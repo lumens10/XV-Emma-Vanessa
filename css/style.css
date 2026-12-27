@@ -1942,9 +1942,6 @@ text-transform: uppercase;
 }
 
 .hero-title-image {
-    position: relative;
-    left: var(--hero-emma-image-x);
-    top: var(--hero-emma-image-y);
     display: block;
     width: var(--hero-title-image-width);
     max-width: min(var(--hero-title-image-max-width), calc(100vw - 40px));
@@ -1952,6 +1949,10 @@ text-transform: uppercase;
     height: auto;
     margin: 0 auto;
     object-fit: contain;
+    transform: translate(
+        var(--hero-emma-image-x),
+        var(--hero-emma-image-y)
+    );
 }
 
 .hero-extra-wrap {
@@ -6678,7 +6679,6 @@ body.gallery-lightbox-open {
         --hero-title-image-max-height: 180px;
         --hero-extra-image-max-width: 280px;
         --hero-extra-image-max-height: 180px;
-        --hero-emma-image-y: 130px;
         --hero-eyebrow-y: -120px;
         --hero-text-size: 21px;
         --hero-text-y: 150px;
