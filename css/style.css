@@ -1942,6 +1942,9 @@ text-transform: uppercase;
 }
 
 .hero-title-image {
+    position: relative;
+    left: var(--hero-emma-image-x);
+    top: var(--hero-emma-image-y);
     display: block;
     width: var(--hero-title-image-width);
     max-width: min(var(--hero-title-image-max-width), calc(100vw - 40px));
@@ -1949,15 +1952,13 @@ text-transform: uppercase;
     height: auto;
     margin: 0 auto;
     object-fit: contain;
-    translate: var(--hero-emma-image-x) var(--hero-emma-image-y);
 }
 
 .hero-extra-wrap {
     position: absolute;
-    left: 50%;
-    top: 100%;
+    left: calc(50% + var(--hero-misxv-image-x));
+    top: calc(100% + var(--hero-misxv-image-y));
     transform: translateX(-50%);
-    translate: var(--hero-misxv-image-x) var(--hero-misxv-image-y);
 }
 
 .hero-extra-image {
