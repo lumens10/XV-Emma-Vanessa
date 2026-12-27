@@ -1948,26 +1948,6 @@ text-transform: uppercase;
 }
 
 /* =========================================================
-   ANIMACIÓN — Emma Vanessa
-========================================================= */
-
-#invitation.is-visible .hero h1 {
-
-    animation:
-        heroTextAppear
-        1.8s
-        ease-out
-        forwards;
-
-    animation-delay:
-        1.4s;
-
-    opacity:
-        0;
-}
-
-
-/* =========================================================
    ANIMACIÓN — FRASE
 ========================================================= */
 
