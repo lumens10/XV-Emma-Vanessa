@@ -102,14 +102,14 @@
 --hero-title-image-max-width: 85vw;
 --hero-title-image-max-height: 25svh;
 --hero-title-image-x: 0px;
---hero-title-image-y: -445px;
+--hero-title-image-y: 0px;
 --hero-title-x: 0px;
 --hero-title-y: 0px;
 /* --- Segunda imagen PNG independiente --- */
 --hero-secondary-image-width: 170px;
 --hero-secondary-image-max-width: 85vw;
 --hero-secondary-image-max-height: 25svh;
---hero-secondary-image-x: 0px;
+--hero-secondary-image-x: 100px;
 --hero-secondary-image-y: 0px;
 --hero-secondary-image-opacity: 0;
 --hero-secondary-image-duration: 1.8s;
