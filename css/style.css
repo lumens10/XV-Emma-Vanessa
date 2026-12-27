@@ -101,14 +101,10 @@
 --hero-title-image-width: 170px;
 --hero-title-image-max-width: 85vw;
 --hero-title-image-max-height: 25svh;
---hero-emma-image-x: 0px;
---hero-emma-image-y: -445px;
-/* --- Segundo PNG: Mis XV --- */
---hero-extra-image-width: 100px;
---hero-extra-image-max-width: 85vw;
---hero-extra-image-max-height: 25svh;
---hero-misxv-image-x: 0px;
---hero-misxv-image-y: 0px;
+--hero-title-image-x: 0px;
+--hero-title-image-y: -445px;
+--hero-title-x: 0px;
+--hero-title-y: -100px;
 /* --- MIS XV --- */
 --hero-eyebrow-size: 40px;
 --hero-eyebrow-letter-spacing: 3px;
@@ -1913,10 +1909,6 @@ text-transform: uppercase;
    NOMBRE — Emma Vanessa
 ========================================================= */
 
-.hero-title-stack {
-    position: relative;
-}
-
 .hero h1 {
     margin:
         var(--hero-title-margin);
@@ -1939,6 +1931,9 @@ text-transform: uppercase;
     color:
         var(--hero-title-color);
 
+    translate:
+        var(--hero-title-x)
+        var(--hero-title-y);
 }
 
 .hero-title-image {
@@ -1949,42 +1944,7 @@ text-transform: uppercase;
     height: auto;
     margin: 0 auto;
     object-fit: contain;
-    transform: translate(
-        var(--hero-emma-image-x),
-        var(--hero-emma-image-y)
-    );
-}
-
-.hero-extra-wrap {
-    position: absolute;
-    left: calc(50% + var(--hero-misxv-image-x));
-    top: calc(50% + var(--hero-misxv-image-y));
-    transform: translate(-50%, -50%);
-    z-index: 3;
-}
-
-.hero-extra-image {
-    display: block;
-    width: var(--hero-extra-image-width);
-    max-width: min(var(--hero-extra-image-max-width), calc(100vw - 40px));
-    max-height: var(--hero-extra-image-max-height);
-    height: auto;
-    margin: 0 auto;
-    object-fit: contain;
-}
-
-#invitation.is-visible .hero-extra-image {
-    animation:
-        heroTextAppear
-        1.8s
-        ease-out
-        forwards;
-
-    animation-delay:
-        1.4s;
-
-    opacity:
-        0;
+    translate: var(--hero-title-image-x) var(--hero-title-image-y);
 }
 
 /* =========================================================
@@ -6678,8 +6638,6 @@ body.gallery-lightbox-open {
         --hero-title-size: 100px;
         --hero-title-image-max-width: 280px;
         --hero-title-image-max-height: 180px;
-        --hero-extra-image-max-width: 280px;
-        --hero-extra-image-max-height: 180px;
         --hero-eyebrow-y: -120px;
         --hero-text-size: 21px;
         --hero-text-y: 150px;
