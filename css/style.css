@@ -235,7 +235,7 @@
     --count-title-y: 0px;
     --count-item-padding: 0 clamp(6px,2vw,16px);
     --count-gap: 0px;
-    --count-number-size: clamp(26px,7vw,50px);
+    --count-number-size: 32px;
     --count-number-weight: 500;
     --count-number-line-height: 1;
     --count-number-margin-bottom: 8px;
@@ -6667,7 +6667,6 @@ body.gallery-lightbox-open {
         --intro-title-size: 43px;
         --count-item-padding: 0 16px;
         --count-title-size: 30px;
-        --count-number-size: 42px;
         --date-details-gap: 60px;
         --date-detail-min-width: 100px;
         --event-min-height: 675px;
