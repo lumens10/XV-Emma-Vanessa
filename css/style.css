@@ -102,9 +102,18 @@
 --hero-title-image-max-width: 85vw;
 --hero-title-image-max-height: 25svh;
 --hero-title-image-x: 0px;
---hero-title-image-y: 0px;
+--hero-title-image-y: -445px;
 --hero-title-x: 0px;
---hero-title-y: 0px;
+--hero-title-y: -100px;
+/* --- Segunda imagen PNG independiente --- */
+--hero-secondary-image-width: 170px;
+--hero-secondary-image-max-width: 85vw;
+--hero-secondary-image-max-height: 25svh;
+--hero-secondary-image-x: 0px;
+--hero-secondary-image-y: 0px;
+--hero-secondary-image-opacity: 0;
+--hero-secondary-image-duration: 1.8s;
+--hero-secondary-image-delay: 1.4s;
 /* --- MIS XV --- */
 --hero-eyebrow-size: 40px;
 --hero-eyebrow-letter-spacing: 3px;
@@ -1945,6 +1954,39 @@ text-transform: uppercase;
     margin: 0 auto;
     object-fit: contain;
     translate: var(--hero-title-image-x) var(--hero-title-image-y);
+}
+
+.hero-secondary-image-wrap {
+    position: absolute;
+    left: calc(50% + var(--hero-secondary-image-x));
+    top: calc(50% + var(--hero-secondary-image-y));
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    pointer-events: none;
+}
+
+.hero-secondary-image {
+    display: block;
+    width: var(--hero-secondary-image-width);
+    max-width: min(var(--hero-secondary-image-max-width), calc(100vw - 40px));
+    max-height: var(--hero-secondary-image-max-height);
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+#invitation.is-visible .hero-secondary-image {
+    animation:
+        heroTextAppear
+        var(--hero-secondary-image-duration)
+        ease-out
+        forwards;
+
+    animation-delay:
+        var(--hero-secondary-image-delay);
+
+    opacity:
+        var(--hero-secondary-image-opacity);
 }
 
 /* =========================================================
