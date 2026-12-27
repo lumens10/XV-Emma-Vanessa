@@ -107,8 +107,8 @@
 --hero-extra-image-width: 100px;
 --hero-extra-image-max-width: 85vw;
 --hero-extra-image-max-height: 25svh;
---hero-misxv-image-x: 100px;
---hero-misxv-image-y: -100px;
+--hero-misxv-image-x: 0px;
+--hero-misxv-image-y: 0px;
 /* --- MIS XV --- */
 --hero-eyebrow-size: 40px;
 --hero-eyebrow-letter-spacing: 3px;
