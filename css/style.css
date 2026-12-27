@@ -664,13 +664,13 @@
 --dress-label-letter-spacing: 2px;
 --dress-label-margin: 0 0 20px;
 --dress-label-x: 0px;
---dress-label-y: -125px;
+--dress-label-y: -135px;
 /* --- Icono: ♡ --- */
 --dress-icon-margin: 30px 0;
 --dress-icon-size: 70px;
 --dress-icon-color: #7f2855;
 --dress-icon-x: 0px;
---dress-icon-y: -130px;
+--dress-icon-y: -140px;
 /* --- Título: Formal --- */
 --dress-title-color: #7f2855;
 --dress-title-font: 'Cormorant Garamond', serif;
@@ -679,7 +679,7 @@
 --dress-title-letter-spacing: 0px;
 --dress-title-margin: 20px auto 30px;
 --dress-title-x: 0px;
---dress-title-y: -140px;
+--dress-title-y: -150px;
 /* --- ornamen png --- */
 --dress-ornament-width: 120px;
 --dress-ornament-margin: 0 auto;
