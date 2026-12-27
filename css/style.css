@@ -243,7 +243,7 @@
     --count-number-font: 'El Messiri', sans-serif;
     --count-number-x: 0px;
     --count-number-y: 0px;
-    --count-label-size: clamp(9px,2.5vw,14px);
+    --count-label-size: 10px;
     --count-label-weight: 400;
     --count-label-letter-spacing: 2px;
     --count-label-margin-top: 0px;
@@ -6668,7 +6668,6 @@ body.gallery-lightbox-open {
         --count-item-padding: 0 16px;
         --count-title-size: 30px;
         --count-number-size: 42px;
-        --count-label-size: 12px;
         --date-details-gap: 60px;
         --date-detail-min-width: 100px;
         --event-min-height: 675px;
