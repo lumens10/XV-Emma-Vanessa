@@ -1958,8 +1958,9 @@ text-transform: uppercase;
 .hero-extra-wrap {
     position: absolute;
     left: calc(50% + var(--hero-misxv-image-x));
-    top: calc(100% + var(--hero-misxv-image-y));
-    transform: translateX(-50%);
+    top: calc(50% + var(--hero-misxv-image-y));
+    transform: translate(-50%, -50%);
+    z-index: 3;
 }
 
 .hero-extra-image {
