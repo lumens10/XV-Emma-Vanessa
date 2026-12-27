@@ -184,6 +184,51 @@
     --intro-p2-font: 'Montserrat', sans-serif;
     --intro-p2-x: 0px;
     --intro-p2-y: 0px;
+    --intro-p3-margin: 20px auto;
+    --intro-p3-size: 14px;
+    --intro-p3-weight: 300;
+    --intro-p3-line-height: 1.9;
+    --intro-p3-letter-spacing: 0px;
+    --intro-p3-color: #7f2855;
+    --intro-p3-font: 'Montserrat', sans-serif;
+    --intro-p3-x: 0px;
+    --intro-p3-y: 0px;
+    --intro-p4-margin: 20px auto;
+    --intro-p4-size: 14px;
+    --intro-p4-weight: 300;
+    --intro-p4-line-height: 1.9;
+    --intro-p4-letter-spacing: 0px;
+    --intro-p4-color: #7f2855;
+    --intro-p4-font: 'Montserrat', sans-serif;
+    --intro-p4-x: 0px;
+    --intro-p4-y: 0px;
+    --intro-p5-margin: 20px auto;
+    --intro-p5-size: 14px;
+    --intro-p5-weight: 300;
+    --intro-p5-line-height: 1.9;
+    --intro-p5-letter-spacing: 0px;
+    --intro-p5-color: #7f2855;
+    --intro-p5-font: 'Montserrat', sans-serif;
+    --intro-p5-x: 0px;
+    --intro-p5-y: 0px;
+    --intro-p6-margin: 20px auto;
+    --intro-p6-size: 14px;
+    --intro-p6-weight: 300;
+    --intro-p6-line-height: 1.9;
+    --intro-p6-letter-spacing: 0px;
+    --intro-p6-color: #7f2855;
+    --intro-p6-font: 'Montserrat', sans-serif;
+    --intro-p6-x: 0px;
+    --intro-p6-y: 0px;
+    --intro-p7-margin: 20px auto;
+    --intro-p7-size: 14px;
+    --intro-p7-weight: 300;
+    --intro-p7-line-height: 1.9;
+    --intro-p7-letter-spacing: 0px;
+    --intro-p7-color: #7f2855;
+    --intro-p7-font: 'Montserrat', sans-serif;
+    --intro-p7-x: 0px;
+    --intro-p7-y: 0px;
     --intro-label-size: 10px;
     --intro-label-color: #7f2855;
     --intro-label-font: 'Montserrat', sans-serif;
@@ -203,6 +248,11 @@
 --intro-p1-delay: 1.45s;
 --intro-p-new-delay: 1.625s;
 --intro-p2-delay: 1.80s;
+--intro-p3-delay: 1.975s;
+--intro-p4-delay: 2.150s;
+--intro-p5-delay: 2.325s;
+--intro-p6-delay: 2.500s;
+--intro-p7-delay: 2.675s;
 /* POSICIÓN INICIAL DE CADA ELEMENTO */
 --intro-label-from-x: 0px;
 --intro-label-from-y: -35px;
@@ -216,6 +266,16 @@
 --intro-p-new-from-y: 30px;
 --intro-p2-from-x: 50px;
 --intro-p2-from-y: 0px;
+--intro-p3-from-x: 50px;
+--intro-p3-from-y: 0px;
+--intro-p4-from-x: -50px;
+--intro-p4-from-y: 0px;
+--intro-p5-from-x: 50px;
+--intro-p5-from-y: 0px;
+--intro-p6-from-x: -50px;
+--intro-p6-from-y: 0px;
+--intro-p7-from-x: 50px;
+--intro-p7-from-y: 0px;
 
  
     /* ===== CUENTA REGRESIVA ===== */
@@ -6197,7 +6257,12 @@ cursor: pointer;
 .intro .ornament,
 .intro .intro-p1,
 .intro .intro-p-new,
-.intro .intro-p2 {
+.intro .intro-p2,
+.intro .intro-p3,
+.intro .intro-p4,
+.intro .intro-p5,
+.intro .intro-p6,
+.intro .intro-p7 {
 
     opacity: 0;
 
@@ -6267,6 +6332,26 @@ cursor: pointer;
         );
 }
 
+.intro .intro-p3 {
+    transform: translate(var(--intro-p3-from-x), var(--intro-p3-from-y));
+}
+
+.intro .intro-p4 {
+    transform: translate(var(--intro-p4-from-x), var(--intro-p4-from-y));
+}
+
+.intro .intro-p5 {
+    transform: translate(var(--intro-p5-from-x), var(--intro-p5-from-y));
+}
+
+.intro .intro-p6 {
+    transform: translate(var(--intro-p6-from-x), var(--intro-p6-from-y));
+}
+
+.intro .intro-p7 {
+    transform: translate(var(--intro-p7-from-x), var(--intro-p7-from-y));
+}
+
 
 /* ---------------------------------------------------------
    ACTIVACIÓN DE LA ANIMACIÓN
@@ -6282,7 +6367,12 @@ cursor: pointer;
 .intro.animate-content .ornament,
 .intro.animate-content .intro-p1,
 .intro.animate-content .intro-p-new,
-.intro.animate-content .intro-p2 {
+.intro.animate-content .intro-p2,
+.intro.animate-content .intro-p3,
+.intro.animate-content .intro-p4,
+.intro.animate-content .intro-p5,
+.intro.animate-content .intro-p6,
+.intro.animate-content .intro-p7 {
 
     opacity: 1;
 
@@ -6330,6 +6420,12 @@ cursor: pointer;
     transition-delay:
         var(--intro-p2-delay);
 }
+
+.intro.animate-content .intro-p3 { transition-delay: var(--intro-p3-delay); }
+.intro.animate-content .intro-p4 { transition-delay: var(--intro-p4-delay); }
+.intro.animate-content .intro-p5 { transition-delay: var(--intro-p5-delay); }
+.intro.animate-content .intro-p6 { transition-delay: var(--intro-p6-delay); }
+.intro.animate-content .intro-p7 { transition-delay: var(--intro-p7-delay); }
 
 
 /* =========================================================
@@ -6922,6 +7018,11 @@ body.gallery-lightbox-open {
 .intro .intro-p1 { margin: var(--intro-p1-margin); font-family: var(--intro-p1-font); font-size: var(--intro-p1-size); font-weight: var(--intro-p1-weight); line-height: var(--intro-p1-line-height); letter-spacing: var(--intro-p1-letter-spacing); color: var(--intro-p1-color); translate: var(--intro-p1-x) var(--intro-p1-y); }
 .intro .intro-p-new { margin: var(--intro-p-new-margin); font-family: var(--intro-p-new-font); font-size: var(--intro-p-new-size); font-weight: var(--intro-p-new-weight); line-height: var(--intro-p-new-line-height); letter-spacing: var(--intro-p-new-letter-spacing); color: var(--intro-p-new-color); translate: var(--intro-p-new-x) var(--intro-p-new-y); }
 .intro .intro-p2 { margin: var(--intro-p2-margin); font-family: var(--intro-p2-font); font-size: var(--intro-p2-size); font-weight: var(--intro-p2-weight); line-height: var(--intro-p2-line-height); letter-spacing: var(--intro-p2-letter-spacing); color: var(--intro-p2-color); translate: var(--intro-p2-x) var(--intro-p2-y); }
+.intro .intro-p3 { margin: var(--intro-p3-margin); font-family: var(--intro-p3-font); font-size: var(--intro-p3-size); font-weight: var(--intro-p3-weight); line-height: var(--intro-p3-line-height); letter-spacing: var(--intro-p3-letter-spacing); color: var(--intro-p3-color); translate: var(--intro-p3-x) var(--intro-p3-y); }
+.intro .intro-p4 { margin: var(--intro-p4-margin); font-family: var(--intro-p4-font); font-size: var(--intro-p4-size); font-weight: var(--intro-p4-weight); line-height: var(--intro-p4-line-height); letter-spacing: var(--intro-p4-letter-spacing); color: var(--intro-p4-color); translate: var(--intro-p4-x) var(--intro-p4-y); }
+.intro .intro-p5 { margin: var(--intro-p5-margin); font-family: var(--intro-p5-font); font-size: var(--intro-p5-size); font-weight: var(--intro-p5-weight); line-height: var(--intro-p5-line-height); letter-spacing: var(--intro-p5-letter-spacing); color: var(--intro-p5-color); translate: var(--intro-p5-x) var(--intro-p5-y); }
+.intro .intro-p6 { margin: var(--intro-p6-margin); font-family: var(--intro-p6-font); font-size: var(--intro-p6-size); font-weight: var(--intro-p6-weight); line-height: var(--intro-p6-line-height); letter-spacing: var(--intro-p6-letter-spacing); color: var(--intro-p6-color); translate: var(--intro-p6-x) var(--intro-p6-y); }
+.intro .intro-p7 { margin: var(--intro-p7-margin); font-family: var(--intro-p7-font); font-size: var(--intro-p7-size); font-weight: var(--intro-p7-weight); line-height: var(--intro-p7-line-height); letter-spacing: var(--intro-p7-letter-spacing); color: var(--intro-p7-color); translate: var(--intro-p7-x) var(--intro-p7-y); }
 /* =========================================================
    GALERÍA — POSICIÓN INDIVIDUAL DE CADA FOTO
 ========================================================= */
@@ -7063,6 +7164,11 @@ body,
 .intro .intro-p1 { font-size: var(--intro-p1-size); }
 .intro .intro-p-new { font-size: var(--intro-p-new-size); }
 .intro .intro-p2 { font-size: var(--intro-p2-size); }
+.intro .intro-p3 { font-size: var(--intro-p3-size); }
+.intro .intro-p4 { font-size: var(--intro-p4-size); }
+.intro .intro-p5 { font-size: var(--intro-p5-size); }
+.intro .intro-p6 { font-size: var(--intro-p6-size); }
+.intro .intro-p7 { font-size: var(--intro-p7-size); }
 
 .countdown {
     min-width: 0;
