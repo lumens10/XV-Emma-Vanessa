@@ -1917,6 +1917,8 @@ text-transform: uppercase;
 
 .hero h1 {
 
+    position: relative;
+
     margin:
         var(--hero-title-margin);
 
@@ -1955,6 +1957,9 @@ text-transform: uppercase;
 }
 
 .hero-extra-image {
+    position: absolute;
+    left: 50%;
+    top: 100%;
     display: block;
     width: var(--hero-extra-image-width);
     max-width: min(var(--hero-extra-image-max-width), calc(100vw - 40px));
@@ -1962,6 +1967,7 @@ text-transform: uppercase;
     height: auto;
     margin: 0 auto;
     object-fit: contain;
+    transform: translateX(-50%);
     translate: var(--hero-extra-image-x) var(--hero-extra-image-y);
 }
 
