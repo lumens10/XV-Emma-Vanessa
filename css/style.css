@@ -661,7 +661,7 @@
 --dress-label-font: 'Montserrat', sans-serif;
 --dress-label-size: 10px;
 --dress-label-weight: 400;
---dress-label-letter-spacing: 4px;
+--dress-label-letter-spacing: 2px;
 --dress-label-margin: 0 0 20px;
 --dress-label-x: 0px;
 --dress-label-y: -125px;
@@ -674,7 +674,7 @@
 /* --- Título: Formal --- */
 --dress-title-color: #7f2855;
 --dress-title-font: 'Cormorant Garamond', serif;
---dress-title-size: 13px;
+--dress-title-size: 33px;
 --dress-title-weight: 300;
 --dress-title-letter-spacing: 0px;
 --dress-title-margin: 20px auto 30px;
