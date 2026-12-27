@@ -1915,10 +1915,11 @@ text-transform: uppercase;
    NOMBRE — Emma Vanessa
 ========================================================= */
 
-.hero h1 {
-
+.hero-title-stack {
     position: relative;
+}
 
+.hero h1 {
     margin:
         var(--hero-title-margin);
 
