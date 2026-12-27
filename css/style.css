@@ -674,7 +674,7 @@
 /* --- Título: Formal --- */
 --dress-title-color: #7f2855;
 --dress-title-font: 'Cormorant Garamond', serif;
---dress-title-size: clamp(38px,10vw,65px);
+--dress-title-size: clamp(28px,10vw,65px);
 --dress-title-weight: 300;
 --dress-title-letter-spacing: 0px;
 --dress-title-margin: 20px auto 30px;
