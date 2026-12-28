@@ -6981,13 +6981,16 @@ body.gallery-lightbox-open {
    BINDINGS — CADA ELEMENTO USA EL CONTROL DE SU BLOQUE
 ========================================================= */
 .intro .section-label {
+    display: block;
+    position: relative;
+    left: var(--intro-label-x);
+    top: var(--intro-label-y);
     margin: var(--intro-label-margin);
     font-family: var(--intro-label-font);
     font-size: var(--intro-label-size);
     font-weight: var(--intro-label-weight);
     letter-spacing: var(--intro-label-letter-spacing);
     color: var(--intro-label-color);
-    translate: var(--intro-label-x) var(--intro-label-y);
 }
 .dress-section h2 {
     margin: var(--dress-title-margin);
