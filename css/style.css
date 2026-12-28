@@ -161,7 +161,7 @@
     --intro-title-line-height: 1.5;
     --intro-title-margin: 20px auto 30px;
     --intro-title-x: 0px;
-    --intro-title-y: 120px;
+    --intro-title-y: 150px;
     /* a */
     --intro-p1-margin: 10px auto;
     --intro-p1-size: 15px;
@@ -171,17 +171,17 @@
     --intro-p1-color: #7f2855;
     --intro-p1-font: 'Montserrat', sans-serif;
     --intro-p1-x: 0px;
-    --intro-p1-y: 95px;
+    --intro-p1-y: 150px;
     /* Dios */
     --intro-p-new-margin: 20px auto;
-    --intro-p-new-size: 50px;
+    --intro-p-new-size: 70px;
     --intro-p-new-weight: 300;
     --intro-p-new-line-height: var(--intro-content-line-height);
     --intro-p-new-letter-spacing: 0px;
     --intro-p-new-color: #7f2855;
     --intro-p-new-font: 'Parisienne', cursive;
     --intro-p-new-x: 0px;
-    --intro-p-new-y: 85px;
+    --intro-p-new-y: 105px;
     /* quiero compartir */
     --intro-p2-margin: 20px auto;
     --intro-p2-size: 15px;
@@ -191,7 +191,7 @@
     --intro-p2-color: #7f2855;
     --intro-p2-font: 'Montserrat', sans-serif;
     --intro-p2-x: 0px;
-    --intro-p2-y: 105px;
+    --intro-p2-y: 120px;
     /* con ustedes una noche */
     --intro-p3-margin: 20px auto;
     --intro-p3-size: 15px;
@@ -201,7 +201,7 @@
     --intro-p3-color: #7f2855;
     --intro-p3-font: 'Montserrat', sans-serif;
     --intro-p3-x: 0px;
-    --intro-p3-y: 95px;
+    --intro-p3-y: 130px;
     /* inolvidable para celebrar */
     --intro-p4-margin: 20px auto;
     --intro-p4-size: 15px;
@@ -211,17 +211,17 @@
     --intro-p4-color: #7f2855;
     --intro-p4-font: 'Montserrat', sans-serif;
     --intro-p4-x: 0px;
-    --intro-p4-y: 95px;
+    --intro-p4-y: 150px;
     /* Mis 15 */
     --intro-p5-margin: 20px auto;
-    --intro-p5-size: 50px;
+    --intro-p5-size: 70px;
     --intro-p5-weight: 300;
     --intro-p5-line-height: var(--intro-content-line-height);
     --intro-p5-letter-spacing: 0px;
     --intro-p5-color: #7f2855;
     --intro-p5-font: 'Classy Vogue', 'Montserrat', sans-serif;
     --intro-p5-x: 0px;
-    --intro-p5-y: 105px;
+    --intro-p5-y: 150px;
     /* y los sueños que estan */
     --intro-p6-margin: 20px auto;
     --intro-p6-size: 15px;
@@ -250,7 +250,7 @@
     --intro-label-letter-spacing: 2px;
     --intro-label-margin: 0 0 0;
     --intro-label-x: 0px;
-    --intro-label-y: 100px;
+    --intro-label-y: 150px;
  /* =========================================================
    ANIMACIÓN INDIVIDUAL — INTRO
    ========================================================= */
