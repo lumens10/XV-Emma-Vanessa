@@ -937,6 +937,8 @@
 --timeline-section-title-margin: 0;
 --timeline-section-title-x: 0px;
 --timeline-section-title-y: 0px;
+/* --- Movimiento global de todo el contenido --- */
+--timeline-content-position: 0px -30px;
 /* --- Contenedor del Timeline --- */
 --timeline-max-width: 550px;
 --timeline-margin: 60px auto;
@@ -4700,13 +4702,17 @@ line-height: var(--count-number-line-height);
         center center / cover no-repeat;
 }
 
+.timeline-section-content {
+    width: 100%;
+    translate: var(--timeline-content-position);
+}
 
 /* =========================================================
    ETIQUETA DE SECCIÓN
    EL GRAN DÍA
 ========================================================= */
 
-.timeline-section > .section-label {
+.timeline-section-content > .section-label {
 
     margin: var(--timeline-section-label-margin);
 
@@ -4731,7 +4737,7 @@ line-height: var(--count-number-line-height);
    Programa
 ========================================================= */
 
-.timeline-section > h2 {
+.timeline-section-content > h2 {
 
     margin: var(--timeline-section-title-margin);
 
@@ -4902,8 +4908,8 @@ line-height: var(--count-number-line-height);
    ESTADO INICIAL
 --------------------------------------------------------- */
 
-.timeline-section > .section-label,
-.timeline-section > h2,
+.timeline-section-content > .section-label,
+.timeline-section-content > h2,
 .timeline-section .timeline-item {
     opacity: 0;
 
@@ -4920,7 +4926,7 @@ line-height: var(--count-number-line-height);
 --------------------------------------------------------- */
 
 /* EL GRAN DÍA */
-.timeline-section > .section-label {
+.timeline-section-content > .section-label {
     transform:
         translate(
             var(--timeline-section-label-from-x),
@@ -4930,7 +4936,7 @@ line-height: var(--count-number-line-height);
 
 
 /* PROGRAMA */
-.timeline-section > h2 {
+.timeline-section-content > h2 {
     transform:
         translate(
             var(--timeline-section-title-from-x),
@@ -4953,8 +4959,8 @@ line-height: var(--count-number-line-height);
    ESTADO FINAL
 --------------------------------------------------------- */
 
-.timeline-section.animate-content > .section-label,
-.timeline-section.animate-content > h2,
+.timeline-section.animate-content .timeline-section-content > .section-label,
+.timeline-section.animate-content .timeline-section-content > h2,
 .timeline-section.animate-content .timeline-item {
     opacity: 1;
     transform: translate(0, 0);
@@ -4965,12 +4971,12 @@ line-height: var(--count-number-line-height);
    RETRASOS — ENCABEZADO
 --------------------------------------------------------- */
 
-.timeline-section.animate-content > .section-label {
+.timeline-section.animate-content .timeline-section-content > .section-label {
     transition-delay:
         var(--timeline-section-label-delay);
 }
 
-.timeline-section.animate-content > h2 {
+.timeline-section.animate-content .timeline-section-content > h2 {
     transition-delay:
         var(--timeline-section-title-delay);
 }
