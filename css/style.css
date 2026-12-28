@@ -973,6 +973,79 @@
 --timeline-title-margin: 0;
 --timeline-title-x: 0px;
 --timeline-title-y: 0px;
+/* --- Controles individuales de eventos --- */
+--timeline-event-1-time-font: var(--timeline-label-font);
+--timeline-event-1-time-size: var(--timeline-label-size);
+--timeline-event-1-time-weight: var(--timeline-label-weight);
+--timeline-event-1-time-color: var(--timeline-label-color);
+--timeline-event-1-time-x: 0px;
+--timeline-event-1-time-y: 0px;
+--timeline-event-1-title-font: var(--timeline-title-font);
+--timeline-event-1-title-size: var(--timeline-title-size);
+--timeline-event-1-title-weight: var(--timeline-title-weight);
+--timeline-event-1-title-color: var(--timeline-title-color);
+--timeline-event-1-title-x: 0px;
+--timeline-event-1-title-y: 0px;
+--timeline-event-2-time-font: var(--timeline-label-font);
+--timeline-event-2-time-size: var(--timeline-label-size);
+--timeline-event-2-time-weight: var(--timeline-label-weight);
+--timeline-event-2-time-color: var(--timeline-label-color);
+--timeline-event-2-time-x: 0px;
+--timeline-event-2-time-y: 0px;
+--timeline-event-2-title-font: var(--timeline-title-font);
+--timeline-event-2-title-size: var(--timeline-title-size);
+--timeline-event-2-title-weight: var(--timeline-title-weight);
+--timeline-event-2-title-color: var(--timeline-title-color);
+--timeline-event-2-title-x: 0px;
+--timeline-event-2-title-y: 0px;
+--timeline-event-3-time-font: var(--timeline-label-font);
+--timeline-event-3-time-size: var(--timeline-label-size);
+--timeline-event-3-time-weight: var(--timeline-label-weight);
+--timeline-event-3-time-color: var(--timeline-label-color);
+--timeline-event-3-time-x: 0px;
+--timeline-event-3-time-y: 0px;
+--timeline-event-3-title-font: var(--timeline-title-font);
+--timeline-event-3-title-size: var(--timeline-title-size);
+--timeline-event-3-title-weight: var(--timeline-title-weight);
+--timeline-event-3-title-color: var(--timeline-title-color);
+--timeline-event-3-title-x: 0px;
+--timeline-event-3-title-y: 0px;
+--timeline-event-4-time-font: var(--timeline-label-font);
+--timeline-event-4-time-size: var(--timeline-label-size);
+--timeline-event-4-time-weight: var(--timeline-label-weight);
+--timeline-event-4-time-color: var(--timeline-label-color);
+--timeline-event-4-time-x: 0px;
+--timeline-event-4-time-y: 0px;
+--timeline-event-4-title-font: var(--timeline-title-font);
+--timeline-event-4-title-size: var(--timeline-title-size);
+--timeline-event-4-title-weight: var(--timeline-title-weight);
+--timeline-event-4-title-color: var(--timeline-title-color);
+--timeline-event-4-title-x: 0px;
+--timeline-event-4-title-y: 0px;
+--timeline-event-5-time-font: var(--timeline-label-font);
+--timeline-event-5-time-size: var(--timeline-label-size);
+--timeline-event-5-time-weight: var(--timeline-label-weight);
+--timeline-event-5-time-color: var(--timeline-label-color);
+--timeline-event-5-time-x: 0px;
+--timeline-event-5-time-y: 0px;
+--timeline-event-5-title-font: var(--timeline-title-font);
+--timeline-event-5-title-size: var(--timeline-title-size);
+--timeline-event-5-title-weight: var(--timeline-title-weight);
+--timeline-event-5-title-color: var(--timeline-title-color);
+--timeline-event-5-title-x: 0px;
+--timeline-event-5-title-y: 0px;
+--timeline-event-6-time-font: var(--timeline-label-font);
+--timeline-event-6-time-size: var(--timeline-label-size);
+--timeline-event-6-time-weight: var(--timeline-label-weight);
+--timeline-event-6-time-color: var(--timeline-label-color);
+--timeline-event-6-time-x: 0px;
+--timeline-event-6-time-y: 0px;
+--timeline-event-6-title-font: var(--timeline-title-font);
+--timeline-event-6-title-size: var(--timeline-title-size);
+--timeline-event-6-title-weight: var(--timeline-title-weight);
+--timeline-event-6-title-color: var(--timeline-title-color);
+--timeline-event-6-title-x: 0px;
+--timeline-event-6-title-y: 0px;
 /* =========================================================
    ANIMACIÓN INDIVIDUAL — TIMELINE / PROGRAMA
 ========================================================= */
@@ -4953,6 +5026,92 @@ line-height: var(--count-number-line-height);
 .timeline-item:nth-child(8) {
     transition-delay:
         var(--timeline-item-8-delay);
+}
+
+/* Controles individuales de hora y nombre por evento */
+.timeline-section .timeline-item:nth-child(1) span {
+    font-family: var(--timeline-event-1-time-font);
+    font-size: var(--timeline-event-1-time-size);
+    font-weight: var(--timeline-event-1-time-weight);
+    color: var(--timeline-event-1-time-color);
+    translate: var(--timeline-event-1-time-x) var(--timeline-event-1-time-y);
+}
+.timeline-section .timeline-item:nth-child(1) strong {
+    font-family: var(--timeline-event-1-title-font);
+    font-size: var(--timeline-event-1-title-size);
+    font-weight: var(--timeline-event-1-title-weight);
+    color: var(--timeline-event-1-title-color);
+    translate: var(--timeline-event-1-title-x) var(--timeline-event-1-title-y);
+}
+.timeline-section .timeline-item:nth-child(2) span {
+    font-family: var(--timeline-event-2-time-font);
+    font-size: var(--timeline-event-2-time-size);
+    font-weight: var(--timeline-event-2-time-weight);
+    color: var(--timeline-event-2-time-color);
+    translate: var(--timeline-event-2-time-x) var(--timeline-event-2-time-y);
+}
+.timeline-section .timeline-item:nth-child(2) strong {
+    font-family: var(--timeline-event-2-title-font);
+    font-size: var(--timeline-event-2-title-size);
+    font-weight: var(--timeline-event-2-title-weight);
+    color: var(--timeline-event-2-title-color);
+    translate: var(--timeline-event-2-title-x) var(--timeline-event-2-title-y);
+}
+.timeline-section .timeline-item:nth-child(3) span {
+    font-family: var(--timeline-event-3-time-font);
+    font-size: var(--timeline-event-3-time-size);
+    font-weight: var(--timeline-event-3-time-weight);
+    color: var(--timeline-event-3-time-color);
+    translate: var(--timeline-event-3-time-x) var(--timeline-event-3-time-y);
+}
+.timeline-section .timeline-item:nth-child(3) strong {
+    font-family: var(--timeline-event-3-title-font);
+    font-size: var(--timeline-event-3-title-size);
+    font-weight: var(--timeline-event-3-title-weight);
+    color: var(--timeline-event-3-title-color);
+    translate: var(--timeline-event-3-title-x) var(--timeline-event-3-title-y);
+}
+.timeline-section .timeline-item:nth-child(4) span {
+    font-family: var(--timeline-event-4-time-font);
+    font-size: var(--timeline-event-4-time-size);
+    font-weight: var(--timeline-event-4-time-weight);
+    color: var(--timeline-event-4-time-color);
+    translate: var(--timeline-event-4-time-x) var(--timeline-event-4-time-y);
+}
+.timeline-section .timeline-item:nth-child(4) strong {
+    font-family: var(--timeline-event-4-title-font);
+    font-size: var(--timeline-event-4-title-size);
+    font-weight: var(--timeline-event-4-title-weight);
+    color: var(--timeline-event-4-title-color);
+    translate: var(--timeline-event-4-title-x) var(--timeline-event-4-title-y);
+}
+.timeline-section .timeline-item:nth-child(5) span {
+    font-family: var(--timeline-event-5-time-font);
+    font-size: var(--timeline-event-5-time-size);
+    font-weight: var(--timeline-event-5-time-weight);
+    color: var(--timeline-event-5-time-color);
+    translate: var(--timeline-event-5-time-x) var(--timeline-event-5-time-y);
+}
+.timeline-section .timeline-item:nth-child(5) strong {
+    font-family: var(--timeline-event-5-title-font);
+    font-size: var(--timeline-event-5-title-size);
+    font-weight: var(--timeline-event-5-title-weight);
+    color: var(--timeline-event-5-title-color);
+    translate: var(--timeline-event-5-title-x) var(--timeline-event-5-title-y);
+}
+.timeline-section .timeline-item:nth-child(6) span {
+    font-family: var(--timeline-event-6-time-font);
+    font-size: var(--timeline-event-6-time-size);
+    font-weight: var(--timeline-event-6-time-weight);
+    color: var(--timeline-event-6-time-color);
+    translate: var(--timeline-event-6-time-x) var(--timeline-event-6-time-y);
+}
+.timeline-section .timeline-item:nth-child(6) strong {
+    font-family: var(--timeline-event-6-title-font);
+    font-size: var(--timeline-event-6-title-size);
+    font-weight: var(--timeline-event-6-title-weight);
+    color: var(--timeline-event-6-title-color);
+    translate: var(--timeline-event-6-title-x) var(--timeline-event-6-title-y);
 }
 
 /* =========================================================
