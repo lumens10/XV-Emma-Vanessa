@@ -151,7 +151,7 @@
     --intro-ornament-margin-bottom: 0px;
     --intro-ornament-size: inherit;
     --intro-ornament-x: 0px;
-    --intro-ornament-y: 50px;
+    --intro-ornament-y: 0px;
     /* GRATITUD */
     --intro-title-size: 30px;
     --intro-title-weight: 300;
@@ -161,7 +161,7 @@
     --intro-title-line-height: 1.5;
     --intro-title-margin: 20px auto 30px;
     --intro-title-x: 0px;
-    --intro-title-y: 0px;
+    --intro-title-y: 50px;
     /* a */
     --intro-p1-margin: 10px auto;
     --intro-p1-size: 15px;
