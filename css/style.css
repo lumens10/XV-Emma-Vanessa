@@ -144,21 +144,21 @@
     /* Control del tamaño del bloque */
     --intro-section-padding: 110px 25px;
     /* Interlineado general del contenido: 1.9 = 190% del tamaño del texto */
-    --intro-content-line-height: 1;
+    --intro-content-line-height: 1.5;
     --intro-bg-x: 50%;
     --intro-bg-y: 50%;
     --intro-ornament-width: 150px;
     --intro-ornament-margin-bottom: 0px;
     --intro-ornament-size: inherit;
     --intro-ornament-x: 0px;
-    --intro-ornament-y: 0px;
+    --intro-ornament-y: 50px;
     /* GRATITUD */
     --intro-title-size: 30px;
     --intro-title-weight: 300;
     --intro-title-font: 'Montserrat', sans-serif;
     --intro-title-color: #7f2855;
     --intro-title-letter-spacing: 0px;
-    --intro-title-line-height: .95;
+    --intro-title-line-height: 1.5;
     --intro-title-margin: 20px auto 30px;
     --intro-title-x: 0px;
     --intro-title-y: 0px;
