@@ -843,9 +843,9 @@
 --envelope-p1-color: #7f2855;
 --envelope-p1-font: 'Montserrat', sans-serif;
 --envelope-p1-size: 14px;
---envelope-p1-weight: 300;
+--envelope-p1-weight: 400;
 --envelope-p1-line-height: 1.9;
---envelope-p1-letter-spacing: 0px;
+--envelope-p1-letter-spacing: 0.5px;
 --envelope-p1-margin: 20px auto;
 --envelope-p1-x: 0px;
 --envelope-p1-y: -20px;
@@ -853,9 +853,9 @@
 --envelope-p2-color: #7f2855;
 --envelope-p2-font: 'Montserrat', sans-serif;
 --envelope-p2-size: 14px;
---envelope-p2-weight: 300;
+--envelope-p2-weight: 400;
 --envelope-p2-line-height: 1.9;
---envelope-p2-letter-spacing: 0px;
+--envelope-p2-letter-spacing: 0.5px;
 --envelope-p2-margin: 20px auto;
 --envelope-p2-x: 0px;
 --envelope-p2-y: -30px;
@@ -863,9 +863,9 @@
 --envelope-p3-color: #7f2855;
 --envelope-p3-font: 'Montserrat', sans-serif;
 --envelope-p3-size: 14px;
---envelope-p3-weight: 300;
+--envelope-p3-weight: 400;
 --envelope-p3-line-height: 1.9;
---envelope-p3-letter-spacing: 0px;
+--envelope-p3-letter-spacing: 0.5px;
 --envelope-p3-margin: 20px auto;
 --envelope-p3-x: 0px;
 --envelope-p3-y: -50px;
@@ -873,9 +873,9 @@
 --envelope-p4-color: #7f2855;
 --envelope-p4-font: 'Montserrat', sans-serif;
 --envelope-p4-size: 14px;
---envelope-p4-weight: 300;
+--envelope-p4-weight: 400;
 --envelope-p4-line-height: 1.9;
---envelope-p4-letter-spacing: 0px;
+--envelope-p4-letter-spacing: 0.5px;
 --envelope-p4-margin: 20px auto;
 --envelope-p4-x: 0px;
 --envelope-p4-y: -70px;
