@@ -154,10 +154,10 @@
     --intro-ornament-y: 0px;
     /* GRATITUD */
     --intro-title-size: 30px;
-    --intro-title-weight: 550;
+    --intro-title-weight: 400;
     --intro-title-font: 'Montserrat', sans-serif;
     --intro-title-color: #7f2855;
-    --intro-title-letter-spacing: 1px;
+    --intro-title-letter-spacing: 0.5px;
     --intro-title-line-height: 1.5;
     --intro-title-margin: 20px auto 30px;
     --intro-title-x: 0px;
@@ -165,9 +165,9 @@
     /* a */
     --intro-p1-margin: 10px auto;
     --intro-p1-size: 15px;
-    --intro-p1-weight: 300;
+    --intro-p1-weight: 400;
     --intro-p1-line-height: var(--intro-content-line-height);
-    --intro-p1-letter-spacing: 1px;
+    --intro-p1-letter-spacing: 0.5px;
     --intro-p1-color: #7f2855;
     --intro-p1-font: 'Montserrat', sans-serif;
     --intro-p1-x: 0px;
@@ -175,7 +175,7 @@
     /* Dios */
     --intro-p-new-margin: 20px auto;
     --intro-p-new-size: 80px;
-    --intro-p-new-weight: 300;
+    --intro-p-new-weight: 400;
     --intro-p-new-line-height: var(--intro-content-line-height);
     --intro-p-new-letter-spacing: 0px;
     --intro-p-new-color: #7f2855;
@@ -185,9 +185,9 @@
     /* quiero compartir */
     --intro-p2-margin: 20px auto;
     --intro-p2-size: 15px;
-    --intro-p2-weight: 300;
+    --intro-p2-weight: 400;
     --intro-p2-line-height: var(--intro-content-line-height);
-    --intro-p2-letter-spacing: 1px;
+    --intro-p2-letter-spacing: 0.5px;
     --intro-p2-color: #7f2855;
     --intro-p2-font: 'Montserrat', sans-serif;
     --intro-p2-x: 0px;
@@ -195,9 +195,9 @@
     /* con ustedes una noche */
     --intro-p3-margin: 20px auto;
     --intro-p3-size: 15px;
-    --intro-p3-weight: 300;
+    --intro-p3-weight: 400;
     --intro-p3-line-height: var(--intro-content-line-height);
-    --intro-p3-letter-spacing: 1px;
+    --intro-p3-letter-spacing: 0.5px;
     --intro-p3-color: #7f2855;
     --intro-p3-font: 'Montserrat', sans-serif;
     --intro-p3-x: 0px;
@@ -205,9 +205,9 @@
     /* inolvidable para celebrar */
     --intro-p4-margin: 20px auto;
     --intro-p4-size: 15px;
-    --intro-p4-weight: 300;
+    --intro-p4-weight: 400;
     --intro-p4-line-height: var(--intro-content-line-height);
-    --intro-p4-letter-spacing: 1px;
+    --intro-p4-letter-spacing: 0.5px;
     --intro-p4-color: #7f2855;
     --intro-p4-font: 'Montserrat', sans-serif;
     --intro-p4-x: 0px;
@@ -215,7 +215,7 @@
     /* Mis 15 */
     --intro-p5-margin: 20px auto;
     --intro-p5-size: 70px;
-    --intro-p5-weight: 300;
+    --intro-p5-weight: 400;
     --intro-p5-line-height: var(--intro-content-line-height);
     --intro-p5-letter-spacing: 0px;
     --intro-p5-color: #7f2855;
@@ -225,9 +225,9 @@
     /* y los sueños que estan */
     --intro-p6-margin: 20px auto;
     --intro-p6-size: 15px;
-    --intro-p6-weight: 300;
+    --intro-p6-weight: 400;
     --intro-p6-line-height: var(--intro-content-line-height);
-    --intro-p6-letter-spacing: 1px;
+    --intro-p6-letter-spacing: 0.5px;
     --intro-p6-color: #7f2855;
     --intro-p6-font: 'Montserrat', sans-serif;
     --intro-p6-x: 0px;
@@ -235,9 +235,9 @@
     /* por venir */
     --intro-p7-margin: 20px auto;
     --intro-p7-size: 15px;
-    --intro-p7-weight: 300;
+    --intro-p7-weight: 400;
     --intro-p7-line-height: var(--intro-content-line-height);
-    --intro-p7-letter-spacing: 1px;
+    --intro-p7-letter-spacing: 0.5px;
     --intro-p7-color: #7f2855;
     --intro-p7-font: 'Montserrat', sans-serif;
     --intro-p7-x: 0px;
@@ -247,7 +247,7 @@
     --intro-label-color: #7f2855;
     --intro-label-font: 'Montserrat', sans-serif;
     --intro-label-weight: 400;
-    --intro-label-letter-spacing: 1px;
+    --intro-label-letter-spacing: 0.5px;
     --intro-label-margin: 0 0 0;
     --intro-label-x: 0px;
     --intro-label-y: 180px;
