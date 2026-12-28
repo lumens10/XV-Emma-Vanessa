@@ -152,7 +152,7 @@
     --intro-ornament-y: 0px;
     --intro-title-size: 35px;
     --intro-title-weight: 300;
-    --intro-title-font: 'Cormorant Garamond', serif;
+    --intro-title-font: 'Montserrat', sans-serif;
     --intro-title-color: #7f2855;
     --intro-title-letter-spacing: 0px;
     --intro-title-line-height: .95;
@@ -160,7 +160,7 @@
     --intro-title-x: 0px;
     --intro-title-y: 0px;
     --intro-p1-margin: 20px auto;
-    --intro-p1-size: 14px;
+    --intro-p1-size: 35px;
     --intro-p1-weight: 300;
     --intro-p1-line-height: 1.9;
     --intro-p1-letter-spacing: 0px;
