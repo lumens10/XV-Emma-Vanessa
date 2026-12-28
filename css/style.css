@@ -816,7 +816,7 @@
 --envelope-title-letter-spacing: 2px;
 --envelope-title-margin: 20px auto 30px;
 --envelope-title-x: 0px;
---envelope-title-y: -65px;
+--envelope-title-y: -70px;
 /* --- Título dividido --- */
 --envelope-title-1-font: 'Parisienne', cursive;
 --envelope-title-1-size: 65px;
@@ -886,12 +886,12 @@
 --envelope-anim-ease: cubic-bezier(.16, 1, .3, 1);
 /* --- RETRASOS --- */
 --envelope-label-delay: .15s;
---envelope-icon-delay: .45s;
---envelope-title-delay: .80s;
---envelope-p1-delay: 1.15s;
---envelope-p2-delay: 1.35s;
---envelope-p3-delay: 1.55s;
---envelope-p4-delay: 1.75s;
+--envelope-p1-delay: .35s;
+--envelope-p2-delay: .55s;
+--envelope-p3-delay: .75s;
+--envelope-p4-delay: .95s;
+--envelope-icon-delay: 2.75s;
+--envelope-title-delay: 4.55s;
 /* --- POSICIÓN INICIAL --- */
 /* Etiqueta */
 --envelope-label-from-x: 0px;
