@@ -174,7 +174,7 @@
     --intro-p1-y: 150px;
     /* Dios */
     --intro-p-new-margin: 20px auto;
-    --intro-p-new-size: 70px;
+    --intro-p-new-size: 80px;
     --intro-p-new-weight: 300;
     --intro-p-new-line-height: var(--intro-content-line-height);
     --intro-p-new-letter-spacing: 0px;
@@ -221,7 +221,7 @@
     --intro-p5-color: #7f2855;
     --intro-p5-font: 'Classy Vogue', 'Montserrat', sans-serif;
     --intro-p5-x: 0px;
-    --intro-p5-y: 95px;
+    --intro-p5-y: 85px;
     /* y los sueños que estan */
     --intro-p6-margin: 20px auto;
     --intro-p6-size: 15px;
@@ -231,7 +231,7 @@
     --intro-p6-color: #7f2855;
     --intro-p6-font: 'Montserrat', sans-serif;
     --intro-p6-x: 0px;
-    --intro-p6-y: 95px;
+    --intro-p6-y: 65px;
     /* por venir */
     --intro-p7-margin: 20px auto;
     --intro-p7-size: 15px;
@@ -241,7 +241,7 @@
     --intro-p7-color: #7f2855;
     --intro-p7-font: 'Montserrat', sans-serif;
     --intro-p7-x: 0px;
-    --intro-p7-y: 75px;
+    --intro-p7-y: 65px;
     /* con el corazon lleno de */
     --intro-label-size: 15px;
     --intro-label-color: #7f2855;
