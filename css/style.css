@@ -848,7 +848,7 @@
 --envelope-p1-letter-spacing: 0px;
 --envelope-p1-margin: 20px auto;
 --envelope-p1-x: 0px;
---envelope-p1-y: 0px;
+--envelope-p1-y: -50px;
 /* --- Párrafo 2 --- */
 --envelope-p2-color: #7f2855;
 --envelope-p2-font: 'Montserrat', sans-serif;
