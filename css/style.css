@@ -938,7 +938,7 @@
 --timeline-section-title-x: 0px;
 --timeline-section-title-y: 0px;
 /* --- Movimiento global de todo el contenido --- */
---timeline-content-position: 0px -30px;
+--timeline-content-position: 0px -50px;
 /* --- Contenedor del Timeline --- */
 --timeline-max-width: 550px;
 --timeline-margin: 60px auto;
