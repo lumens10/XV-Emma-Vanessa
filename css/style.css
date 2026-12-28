@@ -141,6 +141,8 @@
 
  
     /* ===== INTRO ===== */
+    /* Control del tamaño del bloque */
+    --intro-section-padding: 110px 25px;
     --intro-bg-x: 50%;
     --intro-bg-y: 50%;
     --intro-ornament-width: 150px;
@@ -148,7 +150,7 @@
     --intro-ornament-size: inherit;
     --intro-ornament-x: 0px;
     --intro-ornament-y: 0px;
-    --intro-title-size: clamp(38px,10vw,65px);
+    --intro-title-size: 65px;
     --intro-title-weight: 300;
     --intro-title-font: 'Cormorant Garamond', serif;
     --intro-title-color: #7f2855;
@@ -2253,6 +2255,8 @@ font-size: var(--section-text-size);
 .intro {
 
     position: relative;
+
+    padding: var(--intro-section-padding);
 
     background:
         linear-gradient(
@@ -6760,7 +6764,6 @@ body.gallery-lightbox-open {
         --hero-text-size: 18px;
         --hero-text-y: 150px;
         --hero-date-y: 160px;
-        --intro-title-size: 43px;
         --count-item-padding: 0 16px;
         --count-title-size: 30px;
         --date-details-gap: 60px;
