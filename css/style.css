@@ -817,6 +817,28 @@
 --envelope-title-margin: 20px auto 30px;
 --envelope-title-x: 0px;
 --envelope-title-y: 0px;
+/* --- Título dividido --- */
+--envelope-title-1-font: 'Cormorant Garamond', serif;
+--envelope-title-1-size: 65px;
+--envelope-title-1-weight: 300;
+--envelope-title-1-letter-spacing: 2px;
+--envelope-title-1-color: #7f2855;
+--envelope-title-1-x: 0px;
+--envelope-title-1-y: 0px;
+--envelope-title-2-font: 'Cormorant Garamond', serif;
+--envelope-title-2-size: 65px;
+--envelope-title-2-weight: 300;
+--envelope-title-2-letter-spacing: 2px;
+--envelope-title-2-color: #7f2855;
+--envelope-title-2-x: 0px;
+--envelope-title-2-y: 0px;
+--envelope-title-3-font: 'Cormorant Garamond', serif;
+--envelope-title-3-size: 65px;
+--envelope-title-3-weight: 300;
+--envelope-title-3-letter-spacing: 2px;
+--envelope-title-3-color: #7f2855;
+--envelope-title-3-x: 0px;
+--envelope-title-3-y: 0px;
 /* --- Párrafo 1 --- */
 --envelope-p1-color: #7f2855;
 --envelope-p1-font: 'Montserrat', sans-serif;
@@ -4341,6 +4363,38 @@ line-height: var(--count-number-line-height);
         var(--envelope-title-y);
 }
 
+.envelopes-section .envelope-title-1,
+.envelopes-section .envelope-title-2,
+.envelopes-section .envelope-title-3 {
+    display: block;
+}
+
+.envelopes-section .envelope-title-1 {
+    font-family: var(--envelope-title-1-font);
+    font-size: var(--envelope-title-1-size);
+    font-weight: var(--envelope-title-1-weight);
+    letter-spacing: var(--envelope-title-1-letter-spacing);
+    color: var(--envelope-title-1-color);
+    translate: var(--envelope-title-1-x) var(--envelope-title-1-y);
+}
+
+.envelopes-section .envelope-title-2 {
+    font-family: var(--envelope-title-2-font);
+    font-size: var(--envelope-title-2-size);
+    font-weight: var(--envelope-title-2-weight);
+    letter-spacing: var(--envelope-title-2-letter-spacing);
+    color: var(--envelope-title-2-color);
+    translate: var(--envelope-title-2-x) var(--envelope-title-2-y);
+}
+
+.envelopes-section .envelope-title-3 {
+    font-family: var(--envelope-title-3-font);
+    font-size: var(--envelope-title-3-size);
+    font-weight: var(--envelope-title-3-weight);
+    letter-spacing: var(--envelope-title-3-letter-spacing);
+    color: var(--envelope-title-3-color);
+    translate: var(--envelope-title-3-x) var(--envelope-title-3-y);
+}
 
 /* =========================================================
    TEXTO
@@ -7150,6 +7204,30 @@ body.gallery-lightbox-open {
     letter-spacing: var(--envelope-title-letter-spacing);
     color: var(--envelope-title-color);
     translate: var(--envelope-title-x) var(--envelope-title-y);
+}
+.envelopes-section .envelope-title-1 {
+    font-family: var(--envelope-title-1-font);
+    font-size: var(--envelope-title-1-size);
+    font-weight: var(--envelope-title-1-weight);
+    letter-spacing: var(--envelope-title-1-letter-spacing);
+    color: var(--envelope-title-1-color);
+    translate: var(--envelope-title-1-x) var(--envelope-title-1-y);
+}
+.envelopes-section .envelope-title-2 {
+    font-family: var(--envelope-title-2-font);
+    font-size: var(--envelope-title-2-size);
+    font-weight: var(--envelope-title-2-weight);
+    letter-spacing: var(--envelope-title-2-letter-spacing);
+    color: var(--envelope-title-2-color);
+    translate: var(--envelope-title-2-x) var(--envelope-title-2-y);
+}
+.envelopes-section .envelope-title-3 {
+    font-family: var(--envelope-title-3-font);
+    font-size: var(--envelope-title-3-size);
+    font-weight: var(--envelope-title-3-weight);
+    letter-spacing: var(--envelope-title-3-letter-spacing);
+    color: var(--envelope-title-3-color);
+    translate: var(--envelope-title-3-x) var(--envelope-title-3-y);
 }
 .envelopes-section .envelope-p1 {
     margin: var(--envelope-p1-margin);
