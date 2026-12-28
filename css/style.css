@@ -161,7 +161,7 @@
     --intro-title-line-height: 1.5;
     --intro-title-margin: 20px auto 30px;
     --intro-title-x: 0px;
-    --intro-title-y: 70px;
+    --intro-title-y: 80px;
     /* a */
     --intro-p1-margin: 10px auto;
     --intro-p1-size: 15px;
@@ -171,7 +171,7 @@
     --intro-p1-color: #7f2855;
     --intro-p1-font: 'Montserrat', sans-serif;
     --intro-p1-x: 0px;
-    --intro-p1-y: 70px;
+    --intro-p1-y: 75px;
     /* Dios */
     --intro-p-new-margin: 20px auto;
     --intro-p-new-size: 30px;
@@ -181,7 +181,7 @@
     --intro-p-new-color: #7f2855;
     --intro-p-new-font: 'Montserrat', sans-serif;
     --intro-p-new-x: 0px;
-    --intro-p-new-y: 70px;
+    --intro-p-new-y: 75px;
     /* quiero compartir */
     --intro-p2-margin: 20px auto;
     --intro-p2-size: 15px;
@@ -191,7 +191,7 @@
     --intro-p2-color: #7f2855;
     --intro-p2-font: 'Montserrat', sans-serif;
     --intro-p2-x: 0px;
-    --intro-p2-y: 70px;
+    --intro-p2-y: 75px;
     /* con ustedes una noche */
     --intro-p3-margin: 20px auto;
     --intro-p3-size: 15px;
@@ -201,7 +201,7 @@
     --intro-p3-color: #7f2855;
     --intro-p3-font: 'Montserrat', sans-serif;
     --intro-p3-x: 0px;
-    --intro-p3-y: 70px;
+    --intro-p3-y: 75px;
     /* inolvidable para celebrar */
     --intro-p4-margin: 20px auto;
     --intro-p4-size: 15px;
@@ -211,7 +211,7 @@
     --intro-p4-color: #7f2855;
     --intro-p4-font: 'Montserrat', sans-serif;
     --intro-p4-x: 0px;
-    --intro-p4-y: 70px;
+    --intro-p4-y: 75px;
     /* Mis 15 */
     --intro-p5-margin: 20px auto;
     --intro-p5-size: 30px;
@@ -221,7 +221,7 @@
     --intro-p5-color: #7f2855;
     --intro-p5-font: 'Montserrat', sans-serif;
     --intro-p5-x: 0px;
-    --intro-p5-y: 70px;
+    --intro-p5-y: 75px;
     /* y los sueños que estan */
     --intro-p6-margin: 20px auto;
     --intro-p6-size: 15px;
@@ -231,7 +231,7 @@
     --intro-p6-color: #7f2855;
     --intro-p6-font: 'Montserrat', sans-serif;
     --intro-p6-x: 0px;
-    --intro-p6-y: 70px;
+    --intro-p6-y: 75px;
     /* por venir */
     --intro-p7-margin: 20px auto;
     --intro-p7-size: 15px;
@@ -241,7 +241,7 @@
     --intro-p7-color: #7f2855;
     --intro-p7-font: 'Montserrat', sans-serif;
     --intro-p7-x: 0px;
-    --intro-p7-y: 70px;
+    --intro-p7-y: 75px;
     /* con el corazon lleno de */
     --intro-label-size: 15px;
     --intro-label-color: #7f2855;
@@ -250,7 +250,7 @@
     --intro-label-letter-spacing: 2px;
     --intro-label-margin: 0 0 0;
     --intro-label-x: 0px;
-    --intro-label-y: 70px;
+    --intro-label-y: 80px;
  /* =========================================================
    ANIMACIÓN INDIVIDUAL — INTRO
    ========================================================= */
