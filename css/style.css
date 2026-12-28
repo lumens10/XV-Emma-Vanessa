@@ -882,7 +882,7 @@
 /* =========================================================
    ANIMACIÓN INDIVIDUAL — SOBRES
 ========================================================= */
---envelope-anim-duration: 1.6s;
+--envelope-anim-duration: .8s;
 --envelope-anim-ease: cubic-bezier(.16, 1, .3, 1);
 /* --- RETRASOS --- */
 --envelope-label-delay: .15s;
@@ -890,8 +890,8 @@
 --envelope-p2-delay: .55s;
 --envelope-p3-delay: .75s;
 --envelope-p4-delay: .95s;
---envelope-icon-delay: 2.75s;
---envelope-title-delay: 4.55s;
+--envelope-icon-delay: 1.85s;
+--envelope-title-delay: 2.75s;
 /* --- POSICIÓN INICIAL --- */
 /* Etiqueta */
 --envelope-label-from-x: 0px;
