@@ -161,7 +161,7 @@
     --intro-title-line-height: 1.5;
     --intro-title-margin: 20px auto 30px;
     --intro-title-x: 0px;
-    --intro-title-y: 190px;
+    --intro-title-y: 170px;
     /* a */
     --intro-p1-margin: 10px auto;
     --intro-p1-size: 15px;
@@ -181,7 +181,7 @@
     --intro-p-new-color: #7f2855;
     --intro-p-new-font: 'Parisienne', cursive;
     --intro-p-new-x: 0px;
-    --intro-p-new-y: 150px;
+    --intro-p-new-y: 120px;
     /* quiero compartir */
     --intro-p2-margin: 20px auto;
     --intro-p2-size: 15px;
