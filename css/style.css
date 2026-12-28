@@ -356,7 +356,7 @@
 /* ===== FONDO ===== */
 --date-bg: none;
 /* Control del tamaño del bloque */
---date-section-padding: 90px 25px;
+--date-section-padding: 50px 25px;
 /* ===== ETIQUETA ===== */
 /* RESERVA LA FECHA */
 --date-label-color: #7f2855;
