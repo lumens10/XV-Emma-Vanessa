@@ -150,6 +150,7 @@
     --intro-ornament-size: inherit;
     --intro-ornament-x: 0px;
     --intro-ornament-y: 0px;
+    /* GRATITUD */
     --intro-title-size: 35px;
     --intro-title-weight: 300;
     --intro-title-font: 'Montserrat', sans-serif;
@@ -159,6 +160,7 @@
     --intro-title-margin: 20px auto 30px;
     --intro-title-x: 0px;
     --intro-title-y: 0px;
+    /* a */
     --intro-p1-margin: 20px auto;
     --intro-p1-size: 35px;
     --intro-p1-weight: 300;
@@ -168,8 +170,9 @@
     --intro-p1-font: 'Montserrat', sans-serif;
     --intro-p1-x: 0px;
     --intro-p1-y: 0px;
+    /* GRATITUD */
     --intro-p-new-margin: 20px auto;
-    --intro-p-new-size: 14px;
+    --intro-p-new-size: 35px;
     --intro-p-new-weight: 300;
     --intro-p-new-line-height: 1.9;
     --intro-p-new-letter-spacing: 0px;
@@ -177,6 +180,7 @@
     --intro-p-new-font: 'Montserrat', sans-serif;
     --intro-p-new-x: 0px;
     --intro-p-new-y: 0px;
+    /* GRATITUD */
     --intro-p2-margin: 20px auto;
     --intro-p2-size: 14px;
     --intro-p2-weight: 300;
@@ -186,6 +190,7 @@
     --intro-p2-font: 'Montserrat', sans-serif;
     --intro-p2-x: 0px;
     --intro-p2-y: 0px;
+    /* GRATITUD */
     --intro-p3-margin: 20px auto;
     --intro-p3-size: 14px;
     --intro-p3-weight: 300;
@@ -195,6 +200,7 @@
     --intro-p3-font: 'Montserrat', sans-serif;
     --intro-p3-x: 0px;
     --intro-p3-y: 0px;
+    /* GRATITUD */
     --intro-p4-margin: 20px auto;
     --intro-p4-size: 14px;
     --intro-p4-weight: 300;
@@ -204,6 +210,7 @@
     --intro-p4-font: 'Montserrat', sans-serif;
     --intro-p4-x: 0px;
     --intro-p4-y: 0px;
+    /* GRATITUD */
     --intro-p5-margin: 20px auto;
     --intro-p5-size: 14px;
     --intro-p5-weight: 300;
@@ -213,6 +220,7 @@
     --intro-p5-font: 'Montserrat', sans-serif;
     --intro-p5-x: 0px;
     --intro-p5-y: 0px;
+    /* GRATITUD */
     --intro-p6-margin: 20px auto;
     --intro-p6-size: 14px;
     --intro-p6-weight: 300;
@@ -222,6 +230,7 @@
     --intro-p6-font: 'Montserrat', sans-serif;
     --intro-p6-x: 0px;
     --intro-p6-y: 0px;
+    /* GRATITUD */
     --intro-p7-margin: 20px auto;
     --intro-p7-size: 14px;
     --intro-p7-weight: 300;
@@ -231,6 +240,7 @@
     --intro-p7-font: 'Montserrat', sans-serif;
     --intro-p7-x: 0px;
     --intro-p7-y: 0px;
+    /* GRATITUD */
     --intro-label-size: 10px;
     --intro-label-color: #7f2855;
     --intro-label-font: 'Montserrat', sans-serif;
