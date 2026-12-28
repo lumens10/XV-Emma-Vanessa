@@ -890,8 +890,8 @@
 --envelope-p2-delay: .55s;
 --envelope-p3-delay: .75s;
 --envelope-p4-delay: .95s;
---envelope-icon-delay: 1.85s;
---envelope-title-delay: 2.75s;
+--envelope-icon-delay: 1s;
+--envelope-title-delay: 1.25s;
 /* --- POSICIÓN INICIAL --- */
 /* Etiqueta */
 --envelope-label-from-x: 0px;
