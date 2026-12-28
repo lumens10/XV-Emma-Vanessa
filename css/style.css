@@ -818,21 +818,21 @@
 --envelope-title-x: 0px;
 --envelope-title-y: -65px;
 /* --- Título dividido --- */
---envelope-title-1-font: 'Cormorant Garamond', serif;
+--envelope-title-1-font: 'Parisienne', cursive;
 --envelope-title-1-size: 65px;
 --envelope-title-1-weight: 300;
 --envelope-title-1-letter-spacing: 2px;
 --envelope-title-1-color: #7f2855;
 --envelope-title-1-x: 0px;
 --envelope-title-1-y: 0px;
---envelope-title-2-font: 'Cormorant Garamond', serif;
+--envelope-title-2-font: 'Classy Vogue', 'Montserrat', sans-serif;
 --envelope-title-2-size: 65px;
 --envelope-title-2-weight: 300;
 --envelope-title-2-letter-spacing: 2px;
 --envelope-title-2-color: #7f2855;
 --envelope-title-2-x: 0px;
 --envelope-title-2-y: 0px;
---envelope-title-3-font: 'Cormorant Garamond', serif;
+--envelope-title-3-font: 'Classy Vogue', 'Montserrat', sans-serif;
 --envelope-title-3-size: 65px;
 --envelope-title-3-weight: 300;
 --envelope-title-3-letter-spacing: 2px;
