@@ -798,7 +798,7 @@
 --envelope-label-font: 'Montserrat', sans-serif;
 --envelope-label-size: 13px;
 --envelope-label-weight: 400;
---envelope-label-letter-spacing: 2px;
+--envelope-label-letter-spacing: 0.5px;
 --envelope-label-margin: 0 0 20px;
 --envelope-label-x: 0px;
 --envelope-label-y: 0px;
@@ -817,16 +817,46 @@
 --envelope-title-margin: 20px auto 30px;
 --envelope-title-x: 0px;
 --envelope-title-y: 0px;
-/* --- Texto --- */
---envelope-text-color: #7f2855;
---envelope-text-font: 'Montserrat', sans-serif;
---envelope-text-size: 14px;
---envelope-text-weight: 300;
---envelope-text-line-height: 1.9;
---envelope-text-letter-spacing: 0px;
---envelope-text-margin: 20px auto;
---envelope-text-x: 0px;
---envelope-text-y: 0px;
+/* --- Párrafo 1 --- */
+--envelope-p1-color: #7f2855;
+--envelope-p1-font: 'Montserrat', sans-serif;
+--envelope-p1-size: 14px;
+--envelope-p1-weight: 300;
+--envelope-p1-line-height: 1.9;
+--envelope-p1-letter-spacing: 0px;
+--envelope-p1-margin: 20px auto;
+--envelope-p1-x: 0px;
+--envelope-p1-y: 0px;
+/* --- Párrafo 2 --- */
+--envelope-p2-color: #7f2855;
+--envelope-p2-font: 'Montserrat', sans-serif;
+--envelope-p2-size: 14px;
+--envelope-p2-weight: 300;
+--envelope-p2-line-height: 1.9;
+--envelope-p2-letter-spacing: 0px;
+--envelope-p2-margin: 20px auto;
+--envelope-p2-x: 0px;
+--envelope-p2-y: 0px;
+/* --- Párrafo 3 --- */
+--envelope-p3-color: #7f2855;
+--envelope-p3-font: 'Montserrat', sans-serif;
+--envelope-p3-size: 14px;
+--envelope-p3-weight: 300;
+--envelope-p3-line-height: 1.9;
+--envelope-p3-letter-spacing: 0px;
+--envelope-p3-margin: 20px auto;
+--envelope-p3-x: 0px;
+--envelope-p3-y: 0px;
+/* --- Párrafo 4 --- */
+--envelope-p4-color: #7f2855;
+--envelope-p4-font: 'Montserrat', sans-serif;
+--envelope-p4-size: 14px;
+--envelope-p4-weight: 300;
+--envelope-p4-line-height: 1.9;
+--envelope-p4-letter-spacing: 0px;
+--envelope-p4-margin: 20px auto;
+--envelope-p4-x: 0px;
+--envelope-p4-y: 0px;
 /* =========================================================
    ANIMACIÓN INDIVIDUAL — SOBRES
 ========================================================= */
@@ -836,7 +866,10 @@
 --envelope-label-delay: .15s;
 --envelope-icon-delay: .45s;
 --envelope-title-delay: .80s;
---envelope-text-delay: 1.15s;
+--envelope-p1-delay: 1.15s;
+--envelope-p2-delay: 1.35s;
+--envelope-p3-delay: 1.55s;
+--envelope-p4-delay: 1.75s;
 /* --- POSICIÓN INICIAL --- */
 /* Etiqueta */
 --envelope-label-from-x: 0px;
@@ -847,9 +880,18 @@
 /* Título */
 --envelope-title-from-x: 0px;
 --envelope-title-from-y: 40px;
-/* Texto */
---envelope-text-from-x: 0px;
---envelope-text-from-y: 35px;
+/* Párrafo 1 */
+--envelope-p1-from-x: 0px;
+--envelope-p1-from-y: 35px;
+/* Párrafo 2 */
+--envelope-p2-from-x: 0px;
+--envelope-p2-from-y: 35px;
+/* Párrafo 3 */
+--envelope-p3-from-x: 0px;
+--envelope-p3-from-y: 35px;
+/* Párrafo 4 */
+--envelope-p4-from-x: 0px;
+--envelope-p4-from-y: 35px;
 
 
  
@@ -4214,7 +4256,7 @@ line-height: var(--count-number-line-height);
             rgba(5, 4, 3, 0),
             rgba(5, 4, 3, 0)
         ),
-        url('../images/Fondo 3.jpg')
+        url('../images/Fondo 5.jpg')
         center center /
         cover no-repeat;
 
@@ -4304,25 +4346,68 @@ line-height: var(--count-number-line-height);
    TEXTO
 ========================================================= */
 
-.envelopes-section p {
+.envelopes-section .envelope-p1 {
+    margin: var(--envelope-p1-margin);
+    font-family: var(--envelope-p1-font);
+    font-size: var(--envelope-p1-size);
+    font-weight: var(--envelope-p1-weight);
+    line-height: var(--envelope-p1-line-height);
+    letter-spacing: var(--envelope-p1-letter-spacing);
+    color: var(--envelope-p1-color);
+    translate: var(--envelope-p1-x) var(--envelope-p1-y);
+}
 
-    margin: var(--envelope-text-margin);
+.envelopes-section .envelope-p2 {
+    margin: var(--envelope-p2-margin);
+    font-family: var(--envelope-p2-font);
+    font-size: var(--envelope-p2-size);
+    font-weight: var(--envelope-p2-weight);
+    line-height: var(--envelope-p2-line-height);
+    letter-spacing: var(--envelope-p2-letter-spacing);
+    color: var(--envelope-p2-color);
+    translate: var(--envelope-p2-x) var(--envelope-p2-y);
+}
+.envelopes-section .envelope-p3 {
+    margin: var(--envelope-p3-margin);
+    font-family: var(--envelope-p3-font);
+    font-size: var(--envelope-p3-size);
+    font-weight: var(--envelope-p3-weight);
+    line-height: var(--envelope-p3-line-height);
+    letter-spacing: var(--envelope-p3-letter-spacing);
+    color: var(--envelope-p3-color);
+    translate: var(--envelope-p3-x) var(--envelope-p3-y);
+}
+.envelopes-section .envelope-p4 {
+    margin: var(--envelope-p4-margin);
+    font-family: var(--envelope-p4-font);
+    font-size: var(--envelope-p4-size);
+    font-weight: var(--envelope-p4-weight);
+    line-height: var(--envelope-p4-line-height);
+    letter-spacing: var(--envelope-p4-letter-spacing);
+    color: var(--envelope-p4-color);
+    translate: var(--envelope-p4-x) var(--envelope-p4-y);
+}
 
-    font-family: var(--envelope-text-font);
+.envelopes-section .envelope-p3 {
+    margin: var(--envelope-p3-margin);
+    font-family: var(--envelope-p3-font);
+    font-size: var(--envelope-p3-size);
+    font-weight: var(--envelope-p3-weight);
+    line-height: var(--envelope-p3-line-height);
+    letter-spacing: var(--envelope-p3-letter-spacing);
+    color: var(--envelope-p3-color);
+    translate: var(--envelope-p3-x) var(--envelope-p3-y);
+}
 
-    font-size: var(--envelope-text-size);
-
-    font-weight: var(--envelope-text-weight);
-
-    line-height: var(--envelope-text-line-height);
-
-    letter-spacing: var(--envelope-text-letter-spacing);
-
-    color: var(--envelope-text-color);
-
-    translate:
-        var(--envelope-text-x)
-        var(--envelope-text-y);
+.envelopes-section .envelope-p4 {
+    margin: var(--envelope-p4-margin);
+    font-family: var(--envelope-p4-font);
+    font-size: var(--envelope-p4-size);
+    font-weight: var(--envelope-p4-weight);
+    line-height: var(--envelope-p4-line-height);
+    letter-spacing: var(--envelope-p4-letter-spacing);
+    color: var(--envelope-p4-color);
+    translate: var(--envelope-p4-x) var(--envelope-p4-y);
 }
 /* =========================================================
    ANIMACIÓN INDIVIDUAL — SOBRES
@@ -4336,7 +4421,10 @@ line-height: var(--count-number-line-height);
 .envelopes-section .section-label,
 .envelopes-section .envelope-icon,
 .envelopes-section h2,
-.envelopes-section p {
+.envelopes-section .envelope-p1,
+.envelopes-section .envelope-p2,
+.envelopes-section .envelope-p3,
+.envelopes-section .envelope-p4 {
     opacity: 0;
 
     transition:
@@ -4381,12 +4469,37 @@ line-height: var(--count-number-line-height);
 }
 
 
-/* TEXTO */
-.envelopes-section p {
+/* PÁRRAFO 1 */
+.envelopes-section .envelope-p1 {
     transform:
         translate(
-            var(--envelope-text-from-x),
-            var(--envelope-text-from-y)
+            var(--envelope-p1-from-x),
+            var(--envelope-p1-from-y)
+        );
+}
+
+/* PÁRRAFO 2 */
+.envelopes-section .envelope-p2 {
+    transform:
+        translate(
+            var(--envelope-p2-from-x),
+            var(--envelope-p2-from-y)
+        );
+}
+
+.envelopes-section .envelope-p3 {
+    transform:
+        translate(
+            var(--envelope-p3-from-x),
+            var(--envelope-p3-from-y)
+        );
+}
+
+.envelopes-section .envelope-p4 {
+    transform:
+        translate(
+            var(--envelope-p4-from-x),
+            var(--envelope-p4-from-y)
         );
 }
 
@@ -4398,7 +4511,10 @@ line-height: var(--count-number-line-height);
 .envelopes-section.animate-content .section-label,
 .envelopes-section.animate-content .envelope-icon,
 .envelopes-section.animate-content h2,
-.envelopes-section.animate-content p {
+.envelopes-section.animate-content .envelope-p1,
+.envelopes-section.animate-content .envelope-p2,
+.envelopes-section.animate-content .envelope-p3,
+.envelopes-section.animate-content .envelope-p4 {
     opacity: 1;
     transform: translate(0, 0);
 }
@@ -4423,9 +4539,24 @@ line-height: var(--count-number-line-height);
         var(--envelope-title-delay);
 }
 
-.envelopes-section.animate-content p {
+.envelopes-section.animate-content .envelope-p1 {
     transition-delay:
-        var(--envelope-text-delay);
+        var(--envelope-p1-delay);
+}
+
+.envelopes-section.animate-content .envelope-p2 {
+    transition-delay:
+        var(--envelope-p2-delay);
+}
+
+.envelopes-section.animate-content .envelope-p3 {
+    transition-delay:
+        var(--envelope-p3-delay);
+}
+
+.envelopes-section.animate-content .envelope-p4 {
+    transition-delay:
+        var(--envelope-p4-delay);
 }
 /* =========================================================
    TIMELINE / PROGRAMA
@@ -7020,15 +7151,45 @@ body.gallery-lightbox-open {
     color: var(--envelope-title-color);
     translate: var(--envelope-title-x) var(--envelope-title-y);
 }
-.envelopes-section p {
-    margin: var(--envelope-text-margin);
-    font-family: var(--envelope-text-font);
-    font-size: var(--envelope-text-size);
-    font-weight: var(--envelope-text-weight);
-    line-height: var(--envelope-text-line-height);
-    letter-spacing: var(--envelope-text-letter-spacing);
-    color: var(--envelope-text-color);
-    translate: var(--envelope-text-x) var(--envelope-text-y);
+.envelopes-section .envelope-p1 {
+    margin: var(--envelope-p1-margin);
+    font-family: var(--envelope-p1-font);
+    font-size: var(--envelope-p1-size);
+    font-weight: var(--envelope-p1-weight);
+    line-height: var(--envelope-p1-line-height);
+    letter-spacing: var(--envelope-p1-letter-spacing);
+    color: var(--envelope-p1-color);
+    translate: var(--envelope-p1-x) var(--envelope-p1-y);
+}
+.envelopes-section .envelope-p2 {
+    margin: var(--envelope-p2-margin);
+    font-family: var(--envelope-p2-font);
+    font-size: var(--envelope-p2-size);
+    font-weight: var(--envelope-p2-weight);
+    line-height: var(--envelope-p2-line-height);
+    letter-spacing: var(--envelope-p2-letter-spacing);
+    color: var(--envelope-p2-color);
+    translate: var(--envelope-p2-x) var(--envelope-p2-y);
+}
+.envelopes-section .envelope-p3 {
+    margin: var(--envelope-p3-margin);
+    font-family: var(--envelope-p3-font);
+    font-size: var(--envelope-p3-size);
+    font-weight: var(--envelope-p3-weight);
+    line-height: var(--envelope-p3-line-height);
+    letter-spacing: var(--envelope-p3-letter-spacing);
+    color: var(--envelope-p3-color);
+    translate: var(--envelope-p3-x) var(--envelope-p3-y);
+}
+.envelopes-section .envelope-p4 {
+    margin: var(--envelope-p4-margin);
+    font-family: var(--envelope-p4-font);
+    font-size: var(--envelope-p4-size);
+    font-weight: var(--envelope-p4-weight);
+    line-height: var(--envelope-p4-line-height);
+    letter-spacing: var(--envelope-p4-letter-spacing);
+    color: var(--envelope-p4-color);
+    translate: var(--envelope-p4-x) var(--envelope-p4-y);
 }
 
 /* ===== INTRO: CONTROLES INDIVIDUALES ===== */
