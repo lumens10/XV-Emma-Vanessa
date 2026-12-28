@@ -179,7 +179,7 @@
     --intro-p-new-line-height: var(--intro-content-line-height);
     --intro-p-new-letter-spacing: 0px;
     --intro-p-new-color: #7f2855;
-    --intro-p-new-font: 'Montserrat', sans-serif;
+    --intro-p-new-font: 'Parisienne', cursive;
     --intro-p-new-x: 0px;
     --intro-p-new-y: 85px;
     /* quiero compartir */
@@ -219,7 +219,7 @@
     --intro-p5-line-height: var(--intro-content-line-height);
     --intro-p5-letter-spacing: 0px;
     --intro-p5-color: #7f2855;
-    --intro-p5-font: 'Montserrat', sans-serif;
+    --intro-p5-font: 'Classy Vogue', 'Montserrat', sans-serif;
     --intro-p5-x: 0px;
     --intro-p5-y: 85px;
     /* y los sueños que estan */
