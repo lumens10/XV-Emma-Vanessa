@@ -372,8 +372,8 @@
 --date-number-line-height: .7;
 --date-number-color: #7f2855;
 --date-number-font: 'Cormorant Garamond', serif;
---date-number-x: 100px;
---date-number-y: -40px;
+--date-number-x: 120px;
+--date-number-y: -50px;
 /* ===== MES ===== */
 /* DICIEMBRE */
 --date-month-margin-top: 25px;
@@ -381,16 +381,16 @@
 --date-month-letter-spacing: 7px;
 --date-month-color: #7f2855;
 --date-month-font: 'Montserrat', sans-serif;
---date-month-x: 100px;
---date-month-y: -40px;
+--date-month-x: 120px;
+--date-month-y: -50px;
 /* ===== AÑO ===== */
 /* 2026 */
 --date-year-margin-top: 10px;
 --date-year-size: 26px;
 --date-year-color: #7f2855;
 --date-year-font: 'Cormorant Garamond', serif;
---date-year-x: 100px;
---date-year-y: -40px;
+--date-year-x: 120px;
+--date-year-y: -50px;
 /* ===== DETALLES ===== */
 --date-details-max-width: 500px;
 --date-details-margin: 60px auto 0;
