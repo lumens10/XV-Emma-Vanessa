@@ -28,13 +28,13 @@ const invitation = {
         maps: "https://maps.app.goo.gl/1sqdkLtduQHUvZk4A"
     },
 
-    dressCode: "Formal de noche",
+    dressCode: "Formal",
 
     hotels: {
     title: "Sugerencia de hotel",
 
     description:
-        "Te compartimos algunas opciones cercanas al evento.",
+        "Algunas opciones cercanas al evento.",
 
     hotel1: {
         name: "Posada San Javier",
