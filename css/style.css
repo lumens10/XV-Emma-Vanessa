@@ -1560,7 +1560,7 @@ button {
             rgba(40, 15, 18, 0.18),
             rgba(40, 15, 18, 0.18)
         ),
-        url('../images/uva cuadro.jpg');
+        url('../images/Fondo portada.JPG');
 
     background-position: var(--opening-bg-x) var(--opening-bg-y);
 background-size: cover;
