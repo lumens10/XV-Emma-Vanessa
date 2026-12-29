@@ -357,7 +357,7 @@
    --date-bg: url("../images/Fondo 5.jpg");
    /* Ajusta el JPG dentro del bloque sin mover su contenido */
    --date-bg-x: 50%;
-   --date-bg-y: 50%;
+   --date-bg-y: -50%;
 /* Control del tamaño del bloque */
 --date-section-padding: 80px 25px;
 /* ===== ETIQUETA ===== */
