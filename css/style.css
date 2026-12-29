@@ -559,7 +559,7 @@
    TÍTULO DEL EVENTO
 ========================================================= */
 --event-title-margin: 25px 0;
---event-title-size: clamp(42px, 11vw, 85px);
+--event-title-size: 85px;
 --event-title-weight: 300;
 --event-title-line-height: .9;
 --event-title-letter-spacing: 0px;
