@@ -55,6 +55,8 @@
     --opening-logo-x: 0px;
     --opening-logo-y: -20px;
     --opening-title-margin: -20px 0 28px;
+    --opening-title-x: 0px;
+    --opening-title-y: 0px;
     --opening-title-size: clamp(22px,5vw,34px);
     --opening-title-weight: 500;
     --opening-title-letter-spacing: 5px;
@@ -99,7 +101,7 @@
 --hero-title-color: var(--c-cream);
 --hero-title-font: 'Parisienne', cursive;
 /* --- PNG de Nombre Emma Vanessa --- */
---hero-title-image-width: 270px;
+--hero-title-image-width: 300px;
 --hero-title-image-max-width: 85vw;
 --hero-title-image-max-height: 25svh;
 --hero-title-image-x: 0px;
@@ -1642,6 +1644,8 @@ filter:
 
 .opening-title {
     margin: var(--opening-title-margin);
+
+    translate: var(--opening-title-x) var(--opening-title-y);
 
     font-family: var(--opening-title-font);
 
