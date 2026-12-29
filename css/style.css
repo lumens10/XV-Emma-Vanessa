@@ -741,7 +741,7 @@
 /* Control del tamaño del bloque */
 --dress-section-padding: 180px 25px;
 /* --- Etiqueta: CÓDIGO DE VESTIMENTA --- */
---dress-label-color: var(--c-cream);
+--dress-label-color: #ffffff;
 --dress-label-font: 'Montserrat', sans-serif;
 --dress-label-size: 10px;
 --dress-label-weight: 400;
@@ -752,11 +752,11 @@
 /* --- Icono: ♡ --- */
 --dress-icon-margin: 30px 0;
 --dress-icon-size: 70px;
---dress-icon-color: var(--c-cream);
+--dress-icon-color: #ffffff;
 --dress-icon-x: 0px;
 --dress-icon-y: -140px;
 /* --- Título: Formal --- */
---dress-title-color: var(--c-cream);
+--dress-title-color: #ffffff;
 --dress-title-font: 'Cormorant Garamond', serif;
 --dress-title-size: 33px;
 --dress-title-weight: 300;
