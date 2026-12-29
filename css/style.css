@@ -356,7 +356,7 @@
 /* ===== FONDO ===== */
 --date-bg: none;
 /* Control del tamaño del bloque */
---date-section-padding: 50px 25px;
+--date-section-padding: 80px 25px;
 /* ===== ETIQUETA ===== */
 /* RESERVA LA FECHA */
 --date-label-color: #7f2855;
@@ -2577,7 +2577,7 @@ line-height: var(--count-number-line-height);
     padding: var(--date-section-padding);
 
     background:
-        url("../images/emma4.jpg")
+        url("../images/Fondo 5.jpg")
         center center /
         cover
         no-repeat;
