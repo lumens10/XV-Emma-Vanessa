@@ -56,7 +56,7 @@
     --opening-logo-y: -20px;
     --opening-title-margin: -20px 0 28px;
     --opening-title-x: 0px;
-    --opening-title-y: 10px;
+    --opening-title-y: 15px;
     --opening-title-size: clamp(22px,5vw,34px);
     --opening-title-weight: 500;
     --opening-title-letter-spacing: 5px;
@@ -68,8 +68,9 @@
     --opening-button-weight: 400;
     --opening-button-letter-spacing: 3px;
     --opening-button-color: var(--c-cream);
-    --opening-button-bg: rgba(9,8,7,.85);
+    --opening-button-bg: transparent;
     --opening-button-border: rgba(140,109,49,.75);
+    --opening-button-radius: 30px;
 
  
    /* ===== HERO ===== */
@@ -595,6 +596,7 @@
 --gold-button-color: var(--c-gold);
 --gold-button-border-color: var(--c-gold);
 --gold-button-bg: transparent;
+--gold-button-radius: 30px;
 --gold-button-x: 0px;
 --gold-button-y: 0px;
 /* =========================================================
@@ -614,11 +616,13 @@
 --ceremony-title-delay: .45s;
 --ceremony-time-delay: .80s;
 --ceremony-button-delay: 1.10s;
+--ceremony-button-radius: 30px;
 /* --- RECEPCIÓN --- */
 --reception-label-delay: .15s;
 --reception-title-delay: .45s;
 --reception-time-delay: .80s;
 --reception-button-delay: 1.10s;
+--reception-button-radius: 30px;
 /* --- Movimiento inicial CEREMONIA --- */
 --ceremony-label-from-x: 0px;
 --ceremony-label-from-y: -30px;
@@ -1156,6 +1160,7 @@
 --whatsapp-letter-spacing: 2px;
 --whatsapp-color: #fff;
 --whatsapp-bg: #878c76;
+--whatsapp-radius: 30px;
 --whatsapp-x: 0px;
 --whatsapp-y: 0px;
 /* =========================================================
@@ -1686,6 +1691,7 @@ font-family:
 
     letter-spacing: var(--opening-button-letter-spacing);
 text-transform: uppercase;
+    border-radius: var(--opening-button-radius);
 
     cursor: pointer;
 
@@ -3451,6 +3457,8 @@ line-height: var(--count-number-line-height);
 
     letter-spacing: var(--gold-button-letter-spacing);
 
+    border-radius: var(--gold-button-radius);
+
     text-transform: uppercase;
 
     transition:
@@ -3536,6 +3544,8 @@ line-height: var(--count-number-line-height);
 
 /* Botón */
 .ceremony .gold-button {
+    border-radius: var(--ceremony-button-radius);
+
     transform:
         translate(
             var(--ceremony-button-from-x),
@@ -3625,6 +3635,8 @@ line-height: var(--count-number-line-height);
 
 /* Botón */
 .reception .gold-button {
+    border-radius: var(--reception-button-radius);
+
     transform:
         translate(
             var(--reception-button-from-x),
@@ -5615,7 +5627,7 @@ text-transform: uppercase;
     margin-top: var(--whatsapp-margin-top);
 
     padding: var(--whatsapp-padding);
-border-radius: 2px;
+    border-radius: var(--whatsapp-radius);
 
     background: var(--whatsapp-bg);
 color: var(--whatsapp-color);
