@@ -654,7 +654,7 @@
 --gallery-title-font: 'Cormorant Garamond', serif;
 --gallery-title-margin: 0;
 --gallery-title-x: 0px;
---gallery-title-y: 0px;
+--gallery-title-y: -20px;
 /* --- Galería --- */
 --gallery-max-width: 1000px;
 --gallery-margin: 50px auto 0;
