@@ -357,7 +357,7 @@
    --date-bg: url("../images/Fondo 5.jpg");
    /* Ajusta el JPG dentro del bloque sin mover su contenido */
    --date-bg-x: 50%;
-   --date-bg-y: 70%;
+   --date-bg-y: 85%;
 /* Control del tamaño del bloque */
 --date-section-padding: 130px 25px;
 /* ===== ETIQUETA ===== */
@@ -370,7 +370,7 @@
 /* ===== NÚMERO ===== */
 /* 19 */
 --date-title-margin-top: 25px;
---date-number-size: 42px;
+--date-number-size: 52px;
 --date-number-weight: 300;
 --date-number-line-height: .7;
 --date-number-color: #7f2855;
@@ -380,16 +380,16 @@
 /* ===== MES ===== */
 /* DICIEMBRE */
 --date-month-margin-top: 25px;
---date-month-size: 15px;
+--date-month-size: 25px;
 --date-month-letter-spacing: 7px;
 --date-month-color: #7f2855;
 --date-month-font: 'Montserrat', sans-serif;
 --date-month-x: 0px;
---date-month-y: -30px;
+--date-month-y: -45px;
 /* ===== AÑO ===== */
 /* 2026 */
 --date-year-margin-top: 10px;
---date-year-size: 26px;
+--date-year-size: 36px;
 --date-year-color: #7f2855;
 --date-year-font: 'Cormorant Garamond', serif;
 --date-year-x: 0px;
