@@ -7493,7 +7493,6 @@ body.gallery-lightbox-open {
 ========================================================= */
 .opening-logo { translate: var(--opening-logo-x) var(--opening-logo-y); }
 .hero-photo { translate: var(--hero-photo-x) var(--hero-photo-y); }
-.gold-line { translate: var(--hero-line-x) var(--hero-line-y); }
 .hero .eyebrow { translate: var(--hero-eyebrow-x) var(--hero-eyebrow-y); }
 .hero p { translate: var(--hero-text-x) var(--hero-text-y); }
 .hero-date { translate: var(--hero-date-x) var(--hero-date-y); }
