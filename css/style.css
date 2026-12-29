@@ -354,7 +354,10 @@
  
    /* =================== FECHA ================= */
 /* ===== FONDO ===== */
---date-bg: none;
+   --date-bg: url("../images/Fondo 5.jpg");
+   /* Ajusta el JPG dentro del bloque sin mover su contenido */
+   --date-bg-x: 50%;
+   --date-bg-y: 50%;
 /* Control del tamaño del bloque */
 --date-section-padding: 80px 25px;
 /* ===== ETIQUETA ===== */
@@ -372,7 +375,7 @@
 --date-number-line-height: .7;
 --date-number-color: #7f2855;
 --date-number-font: 'Cormorant Garamond', serif;
---date-number-x: 120px;
+--date-number-x: 0px;
 --date-number-y: -30px;
 /* ===== MES ===== */
 /* DICIEMBRE */
@@ -381,7 +384,7 @@
 --date-month-letter-spacing: 7px;
 --date-month-color: #7f2855;
 --date-month-font: 'Montserrat', sans-serif;
---date-month-x: 120px;
+--date-month-x: 0px;
 --date-month-y: -30px;
 /* ===== AÑO ===== */
 /* 2026 */
@@ -389,7 +392,7 @@
 --date-year-size: 26px;
 --date-year-color: #7f2855;
 --date-year-font: 'Cormorant Garamond', serif;
---date-year-x: 120px;
+--date-year-x: 0px;
 --date-year-y: -30px;
 /* ===== DETALLES ===== */
 --date-details-max-width: 500px;
@@ -2576,11 +2579,10 @@ line-height: var(--count-number-line-height);
 
     padding: var(--date-section-padding);
 
-    background:
-        url("../images/Fondo 5.jpg")
-        center center /
-        cover
-        no-repeat;
+    background-image: var(--date-bg);
+    background-position: var(--date-bg-x) var(--date-bg-y);
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 
