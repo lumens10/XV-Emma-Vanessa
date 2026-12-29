@@ -98,14 +98,15 @@
 --hero-title-letter-spacing: 0px;
 --hero-title-color: var(--c-cream);
 --hero-title-font: 'Parisienne', cursive;
---hero-title-image-width: 170px;
+/* --- PNG de Nombre Emma Vanessa --- */
+--hero-title-image-width: 270px;
 --hero-title-image-max-width: 85vw;
 --hero-title-image-max-height: 25svh;
 --hero-title-image-x: 0px;
 --hero-title-image-y: 0px;
 --hero-title-x: 0px;
 --hero-title-y: -315px;
-/* --- Segunda imagen PNG independiente --- */
+/* --- Segunda imagen PNG Mis 15 --- */
 --hero-secondary-image-width: 100px;
 --hero-secondary-image-max-width: 85vw;
 --hero-secondary-image-max-height: 25svh;
