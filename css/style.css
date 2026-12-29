@@ -78,7 +78,6 @@
 --hero-min-height: 100svh;
 --hero-bg-x: 50%;
 --hero-bg-y: 50%;
---hero-frame-margin: 18px;
 /* --- Bloque completo --- */
 --hero-content-width: 100%;
 --hero-content-max-width: 900px;
@@ -1952,34 +1951,6 @@ text-transform: uppercase;
         cover no-repeat;
 
     text-align: center;
-}
-
-
-/* =========================================================
-   MARCO DEL HERO
-========================================================= */
-
-.hero::after {
-
-    content: "";
-
-    position: absolute;
-
-    inset: 0;
-
-    margin:
-        var(--hero-frame-margin);
-
-    border:
-        1px solid
-        rgba(
-            229,
-            207,
-            156,
-            .18
-        );
-
-    pointer-events: none;
 }
 
 
@@ -7493,6 +7464,7 @@ body.gallery-lightbox-open {
 ========================================================= */
 .opening-logo { translate: var(--opening-logo-x) var(--opening-logo-y); }
 .hero-photo { translate: var(--hero-photo-x) var(--hero-photo-y); }
+.gold-line { translate: var(--hero-line-x) var(--hero-line-y); }
 .hero .eyebrow { translate: var(--hero-eyebrow-x) var(--hero-eyebrow-y); }
 .hero p { translate: var(--hero-text-x) var(--hero-text-y); }
 .hero-date { translate: var(--hero-date-x) var(--hero-date-y); }
