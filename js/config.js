@@ -8,7 +8,7 @@ const invitation = {
         date: "2027-02-06T19:00:00",
         displayDate: "06 de febrero de 2027",
         ceremonyTime: "7:00 PM",
-        receptionTime: "8:00 PM"
+        receptionTime: "8:15 PM"
     },
 
     family: {
